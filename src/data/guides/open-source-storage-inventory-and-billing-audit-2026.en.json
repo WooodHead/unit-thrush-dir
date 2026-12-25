@@ -1,0 +1,485 @@
+{
+  "slug": "open-source-storage-inventory-and-billing-audit-2026",
+  "title": "Open-Source Self-Storage Inventory & Billing Audit (2026)",
+  "subtitle": "SPDX license and freshness audit of 27 GitHub repositories: 16 surviving catalog entries (182,192 stars), 2 media-skipped clean-SPDX repos, 1 policy-excluded medical repo, 8 license or staleness exclusions, and verified 2026 SaaS trade-offs.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. NOT lien-law, eviction, or auction legal advice, tenant insurance underwriting advice, fire or hazardous-goods storage certification, or PCI-DSS sign-off.",
+  "sections": [
+    {
+      "heading": "1. Audit Methodology & Full 27-Repository Disposition",
+      "paragraphs": [
+        "Open-source tools are frequently pitched as a free replacement for self-storage SaaS stacks, yet two errors dominate online directories: listing source-available or custom-licensed repositories as permissive open source, and carrying abandoned projects alongside irrelevant vertical software. For the UnitThrush catalog (152 verified 1:1 entries across 22 commercial, 18 freemium, 16 open-source, and 96 quote-only tools), we audited 27 candidate GitHub repositories representing 498,079 combined stars as of 2026-12-25.",
+        "Each candidate passed through four screening checks before entering the visual catalog: (1) a recognized standard SPDX license identifier (rejecting GitHub NOASSERTION or custom licenses), (2) non-archived status with recent push activity (excluding projects stale since 2024), (3) single-persona relevance to self-storage inventory, maintenance, outreach, documents, support, or billing workflows (excluding unrelated clinical software), and (4) paired local logo and preview media capture.",
+        "Only 16 repositories survived every gate and entered the catalog (182,192 combined stars, modeled at $0 license cost). Two additional clean-SPDX repositories (93,569 stars) passed license and freshness checks but were skipped solely for missing local media pairs. One repository (5,724 stars) was excluded on domain-policy grounds as clinical/EHR medical software. Eight repositories (216,594 stars) failed standard SPDX licensing or push-freshness checks."
+      ],
+      "table": {
+        "headers": [
+          "Audit Bucket",
+          "Repositories",
+          "Combined GitHub Stars",
+          "Catalog Disposition"
+        ],
+        "rows": [
+          [
+            "Surviving clean-SPDX catalog items",
+            "16",
+            "182,192",
+            "Included in 152-item directory ($0 license cost)"
+          ],
+          [
+            "Media-skipped clean-SPDX repos",
+            "2",
+            "93,569",
+            "Omitted solely due to missing local logo + preview pair"
+          ],
+          [
+            "Policy-excluded medical repo",
+            "1",
+            "5,724",
+            "Excluded: clinical/EHR medical software, unrelated to self-storage"
+          ],
+          [
+            "License-excluded or stale repos",
+            "8",
+            "216,594",
+            "Excluded: 7 NOASSERTION/custom licenses + 1 stale since 2024-08-10"
+          ],
+          [
+            "TOTAL AUDITED SHORTLIST",
+            "27",
+            "498,079",
+            "Full audit reconciled as of 2026-12-25"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. All 16 Surviving Clean-SPDX Repositories (182,192 Combined Stars)",
+      "paragraphs": [
+        "Every repository in the table below is non-archived, carries a clean standard SPDX identifier, recorded a push between 2026-12-17 and 2026-12-25, and is modeled at $0 license fee in the UnitThrush catalog. Notice that eight of the sixteen surviving projects recorded pushes on 2026-12-25 itself, underscoring active community or vendor stewardship across email, documentation, asset inventory, invoicing, and help-desk workflows.",
+        "Operators should still remember what '$0 license' means: zero vendor subscription fee for the source code, not zero cost to deploy, secure, back up, or comply with tax, billing, or legal obligations. Sections 3 and 8 break down both license obligations and qualitative ownership trade-offs against verified 2026 SaaS rate cards."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "GitHub Stars",
+          "SPDX License",
+          "Last Push",
+          "Self-Storage Operational Role"
+        ],
+        "rows": [
+          [
+            "knadh/listmonk",
+            "24,845",
+            "AGPL-3.0",
+            "2026-12-25",
+            "Bulk tenant newsletters, rate-change notices & mailing lists"
+          ],
+          [
+            "krayin/laravel-crm",
+            "24,424",
+            "MIT",
+            "2026-12-21",
+            "Commercial tenant lead pipelines & corporate follow-ups"
+          ],
+          [
+            "docmost/docmost",
+            "22,740",
+            "AGPL-3.0",
+            "2026-12-24",
+            "Internal facility SOP wiki, lock procedures & onboarding guides"
+          ],
+          [
+            "netbox-community/netbox",
+            "22,208",
+            "Apache-2.0",
+            "2026-12-24",
+            "Multi-site network, access-point, camera & IP infrastructure tracking"
+          ],
+          [
+            "docusealco/docuseal",
+            "19,409",
+            "AGPL-3.0",
+            "2026-12-21",
+            "Self-hosted document signing for addenda & internal forms"
+          ],
+          [
+            "grokability/snipe-it",
+            "15,426",
+            "AGPL-3.0",
+            "2026-12-21",
+            "Facility asset registry for kiosks, pads, laptops, carts & keys"
+          ],
+          [
+            "grocy/grocy",
+            "9,809",
+            "MIT",
+            "2026-12-20",
+            "Consumable supplies, cleaning stock & recurring maintenance chores"
+          ],
+          [
+            "inventree/InvenTree",
+            "8,257",
+            "MIT",
+            "2026-12-25",
+            "Structured stock control for locks, cylinders & door hardware"
+          ],
+          [
+            "sysadminsmedia/homebox",
+            "8,221",
+            "AGPL-3.0",
+            "2026-12-17",
+            "Lightweight QR-friendly equipment inventory for small single sites"
+          ],
+          [
+            "zammad/zammad",
+            "6,230",
+            "AGPL-3.0",
+            "2026-12-23",
+            "Full multi-channel tenant support ticketing desk"
+          ],
+          [
+            "killbill/killbill",
+            "5,917",
+            "Apache-2.0",
+            "2026-12-24",
+            "Recurring subscription & usage billing engine for engineering teams"
+          ],
+          [
+            "useplunk/plunk",
+            "5,689",
+            "AGPL-3.0",
+            "2026-12-25",
+            "Transactional & event-driven email messaging workflows"
+          ],
+          [
+            "freescout-help-desk/freescout",
+            "4,744",
+            "AGPL-3.0",
+            "2026-12-25",
+            "Lightweight shared email inbox for front-desk tenant inquiries"
+          ],
+          [
+            "Part-DB/Part-DB-server",
+            "1,894",
+            "AGPL-3.0",
+            "2026-12-25",
+            "Spare-parts catalog for gate motors, boards & keypad assemblies"
+          ],
+          [
+            "benjaminjonard/koillection",
+            "1,373",
+            "MIT",
+            "2026-12-25",
+            "Simple catalogued record keeping for site items & reference logs"
+          ],
+          [
+            "SolidInvoice/SolidInvoice",
+            "1,006",
+            "MIT",
+            "2026-12-25",
+            "Straightforward invoicing for commercial/B2B storage accounts"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. SPDX License Breakdown: MIT, Apache-2.0 & AGPL-3.0",
+      "paragraphs": [
+        "Across the 16 surviving repositories, copyleft network licenses dominate by both count and star share. AGPL-3.0 covers 9 repositories totaling 109,198 stars (roughly 59.9% of surviving stars), MIT covers 5 repositories totaling 44,869 stars (roughly 24.6%), and Apache-2.0 covers 2 repositories totaling 28,125 stars (roughly 15.4%). Percentages reflect rounding to one decimal place.",
+        "For an ordinary self-storage operator running unmodified software internally for staff or customer portals, the practical distinction usually matters most when you modify code or embed a tool into a commercial product offered externally. MIT and Apache-2.0 are permissive licenses, while AGPL-3.0 triggers source-code availability obligations for modified versions accessed over a network. This summary is informational only—have qualified legal counsel review license compliance before modifying or distributing any self-hosted build."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Surviving Count",
+          "Combined Stars",
+          "Practical Operator Consideration (Non-Legal-Advice)"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "9",
+            "109,198",
+            "Check network-use source obligations with counsel before customizing or hosting modified forks for external users."
+          ],
+          [
+            "MIT",
+            "5",
+            "44,869",
+            "Permissive standard license; retain copyright and permission notices across internal or custom builds."
+          ],
+          [
+            "Apache-2.0",
+            "2",
+            "28,125",
+            "Permissive standard license with explicit patent provisions; maintain required attribution and notice files."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Functional Mapping & Where Open Source Stops Short",
+      "paragraphs": [
+        "Grouped by everyday self-storage task, the 16 surviving repositories form five clear back-office clusters rather than a single all-in-one facility management suite. Understanding that boundary prevents wasted engineering sprints trying to force an asset tracker to act like a lien-compliant rental ledger."
+      ],
+      "bullets": [
+        "Email & Tenant Outreach (2 repos): knadh/listmonk (24,845 stars, AGPL-3.0) handles newsletter and announcement campaigns; useplunk/plunk (5,689 stars, AGPL-3.0) targets transactional email triggers.",
+        "CRM, SOP Wikis & E-Signatures (3 repos): krayin/laravel-crm (24,424 stars, MIT) tracks corporate/RV/fleet storage leads; docmost/docmost (22,740 stars, AGPL-3.0) houses operating procedures; docusealco/docuseal (19,409 stars, AGPL-3.0) supports self-hosted document signing.",
+        "Asset, Network & Spare-Parts Inventory (7 repos): netbox-community/netbox (22,208 stars, Apache-2.0) maps site APs, cameras, and networking gear; grokability/snipe-it (15,426 stars, AGPL-3.0) tracks facility assets; grocy/grocy (9,809 stars, MIT), inventree/InvenTree (8,257 stars, MIT), sysadminsmedia/homebox (8,221 stars, AGPL-3.0), Part-DB/Part-DB-server (1,894 stars, AGPL-3.0), and benjaminjonard/koillection (1,373 stars, MIT) cover hardware, locks, consumables, and site equipment records.",
+        "Tenant Support Desks (2 repos): zammad/zammad (6,230 stars, AGPL-3.0) provides multi-channel ticketing; freescout-help-desk/freescout (4,744 stars, AGPL-3.0) delivers a lean shared email inbox.",
+        "Recurring Billing & Invoicing (2 repos): killbill/killbill (5,917 stars, Apache-2.0) supplies a developer-grade recurring billing engine; SolidInvoice/SolidInvoice (1,006 stars, MIT) covers lightweight B2B invoicing.",
+        "What these 16 repos do NOT replace out of the box: turnkey unit-map online move-ins, proprietary smart-gate and Bluetooth lock controller integrations, state-specific lien-law/eviction/auction compliance workflows, tenant insurance underwriting programs, fire or hazardous-goods storage certifications, or PCI-DSS compliance sign-off."
+      ]
+    },
+    {
+      "heading": "5. Two Media-Skipped Clean-SPDX Repositories (93,569 Stars)",
+      "paragraphs": [
+        "Strict visual-catalog consistency requires every listed entry among the 152 directory items to carry both a verified local logo and a local preview screenshot. Two widely used, actively maintained, clean-SPDX repositories passed our licensing, non-archived status, and freshness checks—recording pushes on 2026-12-25—but were omitted from the visual catalog solely because automated local media capture lacked a paired logo and preview.",
+        "They remain important options for technical operators evaluating open-source stacks: calcom/cal.diy directly maps to facility tour scheduling (and shares lineage with commercial Cal.com at Teams $12/user/mo and Organizations $28/user/mo), while frappe/erpnext offers a broad GPL-3.0 ERP foundation if a multi-site operator already employs software engineers familiar with ERP maintenance."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "GitHub Stars",
+          "SPDX License",
+          "Last Push",
+          "Catalog Exclusion Cause"
+        ],
+        "rows": [
+          [
+            "calcom/cal.diy",
+            "51,089",
+            "MIT",
+            "2026-12-25",
+            "Clean SPDX and active; omitted solely due to missing paired local logo + preview"
+          ],
+          [
+            "frappe/erpnext",
+            "42,480",
+            "GPL-3.0",
+            "2026-12-25",
+            "Clean SPDX and active; omitted solely due to missing paired local logo + preview"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Policy-Excluded Medical Repository: openemr/openemr",
+      "paragraphs": [
+        "One actively maintained GPL-3.0 repository surfaced during broad GitHub discovery: openemr/openemr (5,724 stars, SPDX: GPL-3.0, last push 2026-12-25). Although it satisfies standard licensing and activity criteria, it was deliberately excluded from UnitThrush.",
+        "The reason is strict single-persona directory scope and domain policy: openemr/openemr is clinical and electronic health record (EHR) medical software, completely unrelated to self-storage unit rentals, smart gates, tenant billing, or facility maintenance. Mixing clinical software into a self-storage procurement directory would confuse operators and introduce healthcare-software scope outside this site's mandate."
+      ]
+    },
+    {
+      "heading": "7. All 8 License-Excluded or Stale Repositories (216,594 Combined Stars)",
+      "paragraphs": [
+        "Some of the best-known self-hostable business projects on GitHub did not pass automated clean-SPDX or freshness checks. Out of the 8 excluded repositories listed below (216,594 combined stars), 7 carry GitHub's NOASSERTION label because their license files use custom, dual, or mixed terms rather than a single standard SPDX identifier, and 1 (crater-invoice-inc/crater) retains AGPL-3.0 but has recorded no push since 2024-08-10.",
+        "Important nuance: NOASSERTION does not automatically mean 'closed source' or unusable. It means automated licensing checks could not verify a clean single standard SPDX license—so any self-storage operator considering twentyhq/twenty, odoo/odoo, metabase/metabase, formbricks/formbricks, invoiceninja/invoiceninja, akaunting/akaunting, or Shelf-nu/shelf.nu should obtain manual legal review of the exact repository license text (especially edition boundaries between community and enterprise folders) before deploying."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "GitHub Stars",
+          "Recorded License",
+          "Last Push",
+          "Audit Exclusion Reason"
+        ],
+        "rows": [
+          [
+            "twentyhq/twenty",
+            "62,706",
+            "NOASSERTION",
+            "2026-12-25",
+            "Missing standard SPDX (NOASSERTION / custom)"
+          ],
+          [
+            "odoo/odoo",
+            "56,680",
+            "NOASSERTION",
+            "2026-12-25",
+            "Missing standard SPDX (NOASSERTION / custom)"
+          ],
+          [
+            "metabase/metabase",
+            "51,121",
+            "NOASSERTION",
+            "2026-12-25",
+            "Missing standard SPDX (NOASSERTION / custom)"
+          ],
+          [
+            "formbricks/formbricks",
+            "13,444",
+            "NOASSERTION",
+            "2026-12-25",
+            "Missing standard SPDX (NOASSERTION / custom)"
+          ],
+          [
+            "invoiceninja/invoiceninja",
+            "10,789",
+            "NOASSERTION",
+            "2026-12-25",
+            "Missing standard SPDX (NOASSERTION / custom)"
+          ],
+          [
+            "akaunting/akaunting",
+            "10,411",
+            "NOASSERTION",
+            "2026-12-18",
+            "Missing standard SPDX (NOASSERTION / custom)"
+          ],
+          [
+            "crater-invoice-inc/crater",
+            "8,366",
+            "AGPL-3.0",
+            "2024-08-10",
+            "Stale repository (no push since 2024)"
+          ],
+          [
+            "Shelf-nu/shelf.nu",
+            "3,077",
+            "NOASSERTION",
+            "2026-12-24",
+            "Missing standard SPDX (NOASSERTION / custom)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Qualitative Self-Hosting Trade-Offs vs Verified 2026 SaaS Prices",
+      "paragraphs": [
+        "Evaluating open source honestly requires comparing a $0 license fee against verified commercial SaaS subscriptions without inventing fictional hosting or engineering dollar estimates. Server capacity, uptime targets, backups, security patching, email deliverability reputation, payment-processing compliance scope, and staff availability vary wildly from operator to operator.",
+        "The matrix below pairs every major workflow area with its clean-SPDX open-source candidates ($0 license) and verified 2026 commercial/freemium SaaS rate cards from the UnitThrush catalog, alongside qualitative ownership trade-offs. Notably, krayin/laravel-crm (24,424 stars, MIT) addresses lead pipelines without a direct standalone CRM benchmark among our 40 modeled USD SaaS vendors."
+      ],
+      "table": {
+        "headers": [
+          "Workflow Area",
+          "Clean-SPDX Candidate(s) ($0 License)",
+          "Verified 2026 SaaS Benchmarks",
+          "Qualitative Self-Hosting Trade-Offs"
+        ],
+        "rows": [
+          [
+            "Email & newsletters",
+            "knadh/listmonk (AGPL-3.0); useplunk/plunk (AGPL-3.0)",
+            "Brevo: $9/mo or $97/yr ($8.08/mo eff.); Std $18/mo. Mailchimp: Free <=250, Ess $13, Std $20, Prem $350",
+            "Requires outbound SMTP relay setup, bounce handling, SPF/DKIM/DMARC upkeep, and sender-reputation monitoring."
+          ],
+          [
+            "SOP wiki & internal docs",
+            "docmost/docmost (AGPL-3.0)",
+            "Notion: Free personal; Plus $10/seat/mo; Business $20/seat/mo",
+            "Low risk to self-host internally; still needs automated backups, TLS renewals, and upgrade testing."
+          ],
+          [
+            "E-signatures",
+            "docusealco/docuseal (AGPL-3.0)",
+            "Docusign: $11/mo Personal, $30 Std, $45 Bus Pro. PandaDoc: Free 5 docs, $19/$35 Starter, $49/$65 Bus",
+            "Saves per-seat fees; confirm audit-trail retention, backup durability, and local e-sign validity with counsel."
+          ],
+          [
+            "Tenant support desk",
+            "zammad/zammad (AGPL-3.0); freescout-help-desk/freescout (AGPL-3.0)",
+            "Zendesk: $19/$55/$115 per agent. Help Scout: $25/$30 Std, $45/$54 Plus. Crisp: Mini $45, Ess $95 flat",
+            "Eliminates per-agent seat growth; requires inbound/outbound mail reliability, spam filtering, and security patches."
+          ],
+          [
+            "Asset & parts inventory",
+            "snipe-it, InvenTree, netbox, grocy, homebox, Part-DB, koillection",
+            "Sortly: Free 100 items; Adv $24/mo ann ($49 mo); Ultra $74/mo ann ($149 mo). Airtable: $20/$45/user",
+            "Internal non-revenue tools carry lower outage stress, but require DB backups and occasional mobile QR setup effort."
+          ],
+          [
+            "Billing & invoicing",
+            "killbill/killbill (Apache-2.0); SolidInvoice/SolidInvoice (MIT)",
+            "Xero: $27/$59/$97. Authorize.net: $25/mo + 2.9%+$0.30 (or $0.10+$0.10). Core PMS: $30 min to $295 cap+",
+            "Highest operational risk: demands strict uptime, tax logic, reconciliation discipline, and PCI-DSS caution."
+          ],
+          [
+            "Tour booking (media-skipped)",
+            "calcom/cal.diy (MIT, 51,089 stars)",
+            "Cal.com: $12/$28. Calendly: $10/$16. Acuity: $16/$20+. Setmore: $5/$12. SavvyCal: $10/$12",
+            "Self-hosting adds calendar-sync credential maintenance compared with generous individual free SaaS tiers."
+          ],
+          [
+            "CRM / lead tracking",
+            "krayin/laravel-crm (MIT, 24,424 stars)",
+            "No standalone commercial CRM in the 40 modeled USD SaaS benchmarks",
+            "Useful for B2B fleet/contractor prospects; requires staff adoption discipline and PHP stack upkeep."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "9. Decision Framework: Hybrid Stack vs Full SaaS by Operator Size",
+      "paragraphs": [
+        "Very few self-storage operators benefit from running every workflow on self-hosted servers. Conversely, growing regional portfolios with technical staff can selectively trim recurring per-seat SaaS expansion by moving low-risk internal back-office functions onto clean-SPDX open-source tools.",
+        "Use the three operational profiles below to align tool choices with maintenance capacity—never purely with star counts."
+      ],
+      "bullets": [
+        "100-unit single-site owner-operator: Favor full commercial/freemium SaaS. Free tiers on Homebase, Setmore, Mailchimp (<=250 contacts), Sortly (<=100 items), Slack, Notion, and PandaDoc (<=5 docs/mo) keep fixed expenses lean without introducing patching, backup, or downtime duties.",
+        "250-unit growth facility without an in-house engineer: Keep core PMS, Authorize.net ($25/mo gateway), SMS reminders, and accounting on managed SaaS. Consider self-hosting only if an external technician already manages your servers—typically starting with low-risk internal tools like docmost/docmost for SOPs or grokability/snipe-it / sysadminsmedia/homebox for equipment records.",
+        "3-site+ regional operator with dedicated IT support: Adopt a hybrid stack. Keep revenue-critical rent collection, gate access control, SMS delivery, and jurisdiction-sensitive rental workflows on supported commercial platforms; evaluate self-hosted listmonk, docmost, freescout/zammad, snipe-it, or netbox where multi-site per-seat SaaS fees compound fastest.",
+        "Avoid premature billing rewrites: Even though killbill/killbill (5,917 stars, Apache-2.0) and SolidInvoice/SolidInvoice (1,006 stars, MIT) are actively maintained, replacing a dedicated self-storage billing system brings heavy testing, reconciliation, tax, legal, and payment-compliance responsibility."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many open-source repositories were audited vs included in the UnitThrush catalog?",
+      "a": "We audited 27 GitHub repositories totaling 498,079 stars as of 2026-12-25. Sixteen clean-SPDX, active repositories (182,192 combined stars) survived into the 152-item visual catalog. Two clean-SPDX repos were media-skipped, one was policy-excluded as medical software, and eight were excluded due to NOASSERTION/custom licenses or staleness since 2024."
+    },
+    {
+      "q": "Why were calcom/cal.diy and frappe/erpnext omitted from the visual catalog despite clean SPDX licenses?",
+      "a": "Both calcom/cal.diy (51,089 stars, MIT, last push 2026-12-25) and frappe/erpnext (42,480 stars, GPL-3.0, last push 2026-12-25) passed our license and freshness checks. They were skipped from the 152-item directory solely because automated local media capture lacked a paired logo and preview screenshot."
+    },
+    {
+      "q": "Why was openemr/openemr excluded when it uses GPL-3.0 and is actively maintained?",
+      "a": "openemr/openemr (5,724 stars, GPL-3.0, last push 2026-12-25) is clinical and electronic health record (EHR) medical software. It was excluded on domain-policy grounds to keep the directory strictly scoped to self-storage operations and free of clinical/medical software."
+    },
+    {
+      "q": "Does NOASSERTION on projects like twentyhq/twenty or odoo/odoo mean they are unusable?",
+      "a": "No. NOASSERTION means GitHub could not match the repository's license file to one clean standard SPDX identifier—often because of custom terms, dual licensing, or mixed community/enterprise directories. All 7 NOASSERTION repos (twentyhq/twenty, odoo/odoo, metabase/metabase, formbricks/formbricks, invoiceninja/invoiceninja, akaunting/akaunting, and Shelf-nu/shelf.nu) require manual legal review of exact license text before commercial deployment."
+    },
+    {
+      "q": "Why was crater-invoice-inc/crater excluded despite carrying AGPL-3.0?",
+      "a": "crater-invoice-inc/crater (8,366 stars, AGPL-3.0) recorded its last push on 2024-08-10. Because it showed no push activity since 2024, it failed the freshness screen for active invoicing and billing software."
+    },
+    {
+      "q": "Do AGPL-3.0 projects like listmonk, docmost, docuseal, or snipe-it prohibit internal business use?",
+      "a": "This guide is informational only and not legal advice. Generally, AGPL-3.0 covers 9 of the 16 surviving repos (109,198 stars) and matters most when modifying software or offering it over a network to users—where source-code sharing obligations may apply. Consult qualified legal counsel regarding your exact deployment model."
+    },
+    {
+      "q": "Why does this guide avoid listing specific dollar estimates for self-hosting servers?",
+      "a": "Unlike public SaaS rate cards, actual self-hosting cost depends heavily on redundancy requirements, backup policy, staff salaries, email-relay usage, and security-patching discipline. Rather than inventing generic server prices, this audit pairs $0 license fees strictly against verified 2026 SaaS dollar prices and qualitative ownership trade-offs."
+    },
+    {
+      "q": "Can open-source tools replace compliance advice, lien notices, or PCI-DSS sign-off?",
+      "a": "No. Self-hosted software provides technical utilities only. It never substitutes for lien-law, eviction, or auction legal advice, tenant insurance underwriting advice, fire or hazardous-goods storage certification, or PCI-DSS compliance sign-off."
+    }
+  ],
+  "sources": [
+    { "label": "knadh/listmonk (GitHub)", "url": "https://github.com/knadh/listmonk" },
+    { "label": "krayin/laravel-crm (GitHub)", "url": "https://github.com/krayin/laravel-crm" },
+    { "label": "docmost/docmost (GitHub)", "url": "https://github.com/docmost/docmost" },
+    { "label": "netbox-community/netbox (GitHub)", "url": "https://github.com/netbox-community/netbox" },
+    { "label": "docusealco/docuseal (GitHub)", "url": "https://github.com/docusealco/docuseal" },
+    { "label": "grokability/snipe-it (GitHub)", "url": "https://github.com/grokability/snipe-it" },
+    { "label": "grocy/grocy (GitHub)", "url": "https://github.com/grocy/grocy" },
+    { "label": "inventree/InvenTree (GitHub)", "url": "https://github.com/inventree/InvenTree" },
+    { "label": "sysadminsmedia/homebox (GitHub)", "url": "https://github.com/sysadminsmedia/homebox" },
+    { "label": "zammad/zammad (GitHub)", "url": "https://github.com/zammad/zammad" },
+    { "label": "killbill/killbill (GitHub)", "url": "https://github.com/killbill/killbill" },
+    { "label": "useplunk/plunk (GitHub)", "url": "https://github.com/useplunk/plunk" },
+    { "label": "freescout-help-desk/freescout (GitHub)", "url": "https://github.com/freescout-help-desk/freescout" },
+    { "label": "Part-DB/Part-DB-server (GitHub)", "url": "https://github.com/Part-DB/Part-DB-server" },
+    { "label": "benjaminjonard/koillection (GitHub)", "url": "https://github.com/benjaminjonard/koillection" },
+    { "label": "SolidInvoice/SolidInvoice (GitHub)", "url": "https://github.com/SolidInvoice/SolidInvoice" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" },
+    { "label": "Docusign Products & Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "Sortly Pricing", "url": "https://www.sortly.com/pricing/" },
+    { "label": "Xero US Pricing Plans", "url": "https://www.xero.com/us/pricing-plans/" },
+    { "label": "Authorize.net Pricing", "url": "https://www.authorize.net/sign-up/pricing.html" }
+  ]
+}

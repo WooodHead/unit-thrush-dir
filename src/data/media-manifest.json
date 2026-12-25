@@ -1,0 +1,914 @@
+{
+  "6storage": {
+    "logo": "/media/items/logos/6storage.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/6storage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "acuity-ss": {
+    "logo": "/media/items/logos/acuity-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/acuity-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "adverank": {
+    "logo": "/media/items/logos/adverank.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/adverank.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ahrefs-ss": {
+    "logo": "/media/items/logos/ahrefs-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ahrefs-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "airtable-ss": {
+    "logo": "/media/items/logos/airtable-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/airtable-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "arcules-ss": {
+    "logo": "/media/items/logos/arcules-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/arcules-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "authnet-ss": {
+    "logo": "/media/items/logos/authnet-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/authnet-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "axis-ss": {
+    "logo": "/media/items/logos/axis-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/axis-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bearbox": {
+    "logo": "/media/items/logos/bearbox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bearbox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bill-ss": {
+    "logo": "/media/items/logos/bill-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bill-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "birdeye-ss": {
+    "logo": "/media/items/logos/birdeye-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/birdeye-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "boxie24-tech": {
+    "logo": "/media/items/logos/boxie24-tech.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/boxie24-tech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brevo-ss": {
+    "logo": "/media/items/logos/brevo-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/brevo-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brightlocal-ss": {
+    "logo": "/media/items/logos/brightlocal-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/brightlocal-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "butterflymx-ss": {
+    "logo": "/media/items/logos/butterflymx-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/butterflymx-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cal-com-ss": {
+    "logo": "/media/items/logos/cal-com-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cal-com-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "calendly-ss": {
+    "logo": "/media/items/logos/calendly-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calendly-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "callpotential": {
+    "logo": "/media/items/logos/callpotential.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/callpotential.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "callrail-ss": {
+    "logo": "/media/items/logos/callrail-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/callrail-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ccstorage": {
+    "logo": "/media/items/logos/ccstorage.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ccstorage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crisp-ss": {
+    "logo": "/media/items/logos/crisp-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/crisp-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ctm-ss": {
+    "logo": "/media/items/logos/ctm-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ctm-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cubby": {
+    "logo": "/media/items/logos/cubby.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cubby.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cubework-st": {
+    "logo": "/media/items/logos/cubework-st.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cubework-st.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "davincilock": {
+    "logo": "/media/items/logos/davincilock.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/davincilock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "deputy-ss": {
+    "logo": "/media/items/logos/deputy-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/deputy-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dialpad-ss": {
+    "logo": "/media/items/logos/dialpad-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dialpad-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "digitech-sys": {
+    "logo": "/media/items/logos/digitech-sys.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/digitech-sys.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docmost-oss": {
+    "logo": "/media/items/logos/docmost-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docmost-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docuseal-oss": {
+    "logo": "/media/items/logos/docuseal-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docuseal-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docusign-ss": {
+    "logo": "/media/items/logos/docusign-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docusign-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "doorking": {
+    "logo": "/media/items/logos/doorking.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/doorking.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "doorswap": {
+    "logo": "/media/items/logos/doorswap.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/doorswap.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dropbox-sign-ss": {
+    "logo": "/media/items/logos/dropbox-sign-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dropbox-sign-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easystorage": {
+    "logo": "/media/items/logos/easystorage.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easystorage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "een-ss": {
+    "logo": "/media/items/logos/een-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/een-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "framer-ss": {
+    "logo": "/media/items/logos/framer-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/framer-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "freescout-oss": {
+    "logo": "/media/items/logos/freescout-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/freescout-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gocardless-ss": {
+    "logo": "/media/items/logos/gocardless-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gocardless-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "google-ads-ss": {
+    "logo": "/media/items/logos/google-ads-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/google-ads-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "grocy-oss": {
+    "logo": "/media/items/logos/grocy-oss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/grocy-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hanwha-ss": {
+    "logo": "/media/items/logos/hanwha-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hanwha-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "helpscout-ss": {
+    "logo": "/media/items/logos/helpscout-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/helpscout-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hikvision-ss": {
+    "logo": "/media/items/logos/hikvision-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hikvision-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "homebase-ss": {
+    "logo": "/media/items/logos/homebase-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/homebase-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "homebox-oss": {
+    "logo": "/media/items/logos/homebox-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/homebox-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "housecall-ss": {
+    "logo": "/media/items/logos/housecall-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/housecall-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hubspot-ss": {
+    "logo": "/media/items/logos/hubspot-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hubspot-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "igloohome": {
+    "logo": "/media/items/logos/igloohome.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/igloohome.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "insomniac": {
+    "logo": "/media/items/logos/insomniac.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/insomniac.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "intercom-ss": {
+    "logo": "/media/items/logos/intercom-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/intercom-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inventree-oss": {
+    "logo": "/media/items/logos/inventree-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inventree-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ironwifi-ss": {
+    "logo": "/media/items/logos/ironwifi-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ironwifi-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "killbill-oss": {
+    "logo": "/media/items/logos/killbill-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/killbill-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kinnovis": {
+    "logo": "/media/items/logos/kinnovis.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kinnovis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kisi-ss": {
+    "logo": "/media/items/logos/kisi-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kisi-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "koillection-oss": {
+    "logo": "/media/items/logos/koillection-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/koillection-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "krayin-crm-oss": {
+    "logo": "/media/items/logos/krayin-crm-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/krayin-crm-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "linear-ss": {
+    "logo": "/media/items/logos/linear-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/linear-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "listmonk-oss": {
+    "logo": "/media/items/logos/listmonk-oss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/listmonk-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lockerfox": {
+    "logo": "/media/items/logos/lockerfox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lockerfox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "loom-ss": {
+    "logo": "/media/items/logos/loom-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/loom-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mailchimp-ss": {
+    "logo": "/media/items/logos/mailchimp-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mailchimp-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "maintainx-ss": {
+    "logo": "/media/items/logos/maintainx-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/maintainx-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "make-ss": {
+    "logo": "/media/items/logos/make-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/make-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "masterlock-v": {
+    "logo": "/media/items/logos/masterlock-v.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/masterlock-v.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "netbox-oss": {
+    "logo": "/media/items/logos/netbox-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/netbox-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nextiva-ss": {
+    "logo": "/media/items/logos/nextiva-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nextiva-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nicejob-ss": {
+    "logo": "/media/items/logos/nicejob-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nicejob-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "noke": {
+    "logo": "/media/items/logos/noke.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/noke.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "notion-ss": {
+    "logo": "/media/items/logos/notion-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/notion-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "openphone-ss": {
+    "logo": "/media/items/logos/openphone-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/openphone-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opentech": {
+    "logo": "/media/items/logos/opentech.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/opentech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "padlock-pro": {
+    "logo": "/media/items/logos/padlock-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/padlock-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandadoc-ss": {
+    "logo": "/media/items/logos/pandadoc-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pandadoc-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "partdb-oss": {
+    "logo": "/media/items/logos/partdb-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/partdb-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pipedrive-ss": {
+    "logo": "/media/items/logos/pipedrive-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pipedrive-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "plunk-oss": {
+    "logo": "/media/items/logos/plunk-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plunk-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "podium-ss": {
+    "logo": "/media/items/logos/podium-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/podium-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "prorize": {
+    "logo": "/media/items/logos/prorize.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/prorize.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pti-security": {
+    "logo": "/media/items/logos/pti-security.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pti-security.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quickbooks-ss": {
+    "logo": "/media/items/logos/quickbooks-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/quickbooks-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quikstor": {
+    "logo": "/media/items/logos/quikstor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quikstor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "radius-plus": {
+    "logo": "/media/items/logos/radius-plus.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/radius-plus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "remotepass-ss": {
+    "logo": "/media/items/logos/remotepass-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/remotepass-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "reviewtrackers-ss": {
+    "logo": "/media/items/logos/reviewtrackers-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/reviewtrackers-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rhombus-ss": {
+    "logo": "/media/items/logos/rhombus-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rhombus-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ringcentral-ss": {
+    "logo": "/media/items/logos/ringcentral-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ringcentral-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "s3-partners": {
+    "logo": "/media/items/logos/s3-partners.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/s3-partners.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "safetyculture-ss": {
+    "logo": "/media/items/logos/safetyculture-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/safetyculture-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "salto-ss": {
+    "logo": "/media/items/logos/salto-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/salto-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "savvycal-ss": {
+    "logo": "/media/items/logos/savvycal-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/savvycal-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "seam-ss": {
+    "logo": "/media/items/logos/seam-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/seam-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "selfstorage-com": {
+    "logo": "/media/items/logos/selfstorage-com.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/selfstorage-com.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "selfstorage-mgr": {
+    "logo": "/media/items/logos/selfstorage-mgr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/selfstorage-mgr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "selfstorageauction": {
+    "logo": "/media/items/logos/selfstorageauction.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/selfstorageauction.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "semrush-ss": {
+    "logo": "/media/items/logos/semrush-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/semrush-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sentinel-sys": {
+    "logo": "/media/items/logos/sentinel-sys.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sentinel-sys.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "setmore-ss": {
+    "logo": "/media/items/logos/setmore-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/setmore-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "simpletexting-ss": {
+    "logo": "/media/items/logos/simpletexting-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simpletexting-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sitelink": {
+    "logo": "/media/items/logos/sitelink.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sitelink.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sitelink-corp": {
+    "logo": "/media/items/logos/sitelink-corp.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sitelink-corp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sitelink-myhub": {
+    "logo": "/media/items/logos/sitelink-myhub.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sitelink-myhub.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "slack-ss": {
+    "logo": "/media/items/logos/slack-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slack-ss.jpg",
+    "previewSource": "og-image"
+  },
+  "slicktext-ss": {
+    "logo": "/media/items/logos/slicktext-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/slicktext-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartstop-tech": {
+    "logo": "/media/items/logos/smartstop-tech.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smartstop-tech.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snipe-it-oss": {
+    "logo": "/media/items/logos/snipe-it-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snipe-it-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "solidinvoice-oss": {
+    "logo": "/media/items/logos/solidinvoice-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/solidinvoice-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sortly-ss": {
+    "logo": "/media/items/logos/sortly-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sortly-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spiderdoor": {
+    "logo": "/media/items/logos/spiderdoor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spiderdoor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spotipo-ss": {
+    "logo": "/media/items/logos/spotipo-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spotipo-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-ss": {
+    "logo": "/media/items/logos/square-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "squarespace-ss": {
+    "logo": "/media/items/logos/squarespace-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/squarespace-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stora": {
+    "logo": "/media/items/logos/stora.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stora.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storable": {
+    "logo": "/media/items/logos/storable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storable-pay": {
+    "logo": "/media/items/logos/storable-pay.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/storable-pay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storage-marketing": {
+    "logo": "/media/items/logos/storage-marketing.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/storage-marketing.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storageauctions": {
+    "logo": "/media/items/logos/storageauctions.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storageauctions.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storagecommander": {
+    "logo": "/media/items/logos/storagecommander.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storagecommander.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storagedocs": {
+    "logo": "/media/items/logos/storagedocs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storagedocs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storagefacilitycreator": {
+    "logo": "/media/items/logos/storagefacilitycreator.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storagefacilitycreator.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storagely": {
+    "logo": "/media/items/logos/storagely.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storagely.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storagepug": {
+    "logo": "/media/items/logos/storagepug.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storagepug.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storagestar": {
+    "logo": "/media/items/logos/storagestar.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storagestar.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storagetreasures": {
+    "logo": "/media/items/logos/storagetreasures.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storagetreasures.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "store-local": {
+    "logo": "/media/items/logos/store-local.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/store-local.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storedge": {
+    "logo": "/media/items/logos/storedge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storedge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storeganise": {
+    "logo": "/media/items/logos/storeganise.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storeganise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stripe-ss": {
+    "logo": "/media/items/logos/stripe-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stripe-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "swivl-ss": {
+    "logo": "/media/items/logos/swivl-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/swivl-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "syrasoft": {
+    "logo": "/media/items/logos/syrasoft.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/syrasoft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tenantinc": {
+    "logo": "/media/items/logos/tenantinc.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tenantinc.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "textrequest-ss": {
+    "logo": "/media/items/logos/textrequest-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/textrequest-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tractiq": {
+    "logo": "/media/items/logos/tractiq.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tractiq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "twilio-ss": {
+    "logo": "/media/items/logos/twilio-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/twilio-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "unifi-ss": {
+    "logo": "/media/items/logos/unifi-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/unifi-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "unittrac": {
+    "logo": "/media/items/logos/unittrac.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/unittrac.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "valet-storage": {
+    "logo": "/media/items/logos/valet-storage.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/valet-storage.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "veritec": {
+    "logo": "/media/items/logos/veritec.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/veritec.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "verkada-ss": {
+    "logo": "/media/items/logos/verkada-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/verkada-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wave-ss": {
+    "logo": "/media/items/logos/wave-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wave-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "webflow-ss": {
+    "logo": "/media/items/logos/webflow-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/webflow-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wheniwork-ss": {
+    "logo": "/media/items/logos/wheniwork-ss.png",
+    "logoSource": "ddg-favicon",
+    "preview": "/media/items/previews/wheniwork-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wix-ss": {
+    "logo": "/media/items/logos/wix-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wix-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xero-ss": {
+    "logo": "/media/items/logos/xero-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/xero-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yale-access": {
+    "logo": "/media/items/logos/yale-access.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/yale-access.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yardi-breeze": {
+    "logo": "/media/items/logos/yardi-breeze.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yardi-breeze.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yext-ss": {
+    "logo": "/media/items/logos/yext-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yext-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zammad-oss": {
+    "logo": "/media/items/logos/zammad-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zammad-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zapier-ss": {
+    "logo": "/media/items/logos/zapier-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zapier-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zendesk-ss": {
+    "logo": "/media/items/logos/zendesk-ss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zendesk-ss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-books-ss": {
+    "logo": "/media/items/logos/zoho-books-ss.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zoho-books-ss.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

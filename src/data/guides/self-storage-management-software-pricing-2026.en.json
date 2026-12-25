@@ -1,0 +1,215 @@
+{
+  "slug": "self-storage-management-software-pricing-2026",
+  "title": "Self-Storage Management Software Pricing Guide (2026)",
+  "subtitle": "Per-unit floors, per-facility caps, flat-site pricing, transaction pass-through, and quote-only suites compared across 40 to 1,000 units and 1 to 3 sites.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Every published USD rate reflects publicly posted vendor pricing verified on 2026-12-25 and excludes local taxes, custom migration quotes, merchant underwriting adjustments, and hardware installation. This guide is NOT lien-law, eviction, or auction legal advice, tenant insurance underwriting advice, fire or hazardous-goods storage certification, or PCI-DSS sign-off. Verify contract terms, processing schedules, and statutory requirements directly with each vendor and qualified local counsel before purchasing.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Five Pricing Models Operators Face in 2026",
+      "paragraphs": [
+        "Self-storage operators shopping for facility management software in 2026 encounter five distinct pricing structures rather than a single industry fee schedule. Across the 152 verified products tracked in the UnitThrush catalog as of 2026-12-25, 32 sit in the core facility-management category, while 96 products across the broader directory remain quote-only with no public USD rate card. Only 5 facility-management vendors—Unit Trac, QuikStor, Storage Facility Creator, Storeganise, and CCStorage—plus dedicated website specialist Storagely publish clear starting USD figures online.",
+        "Choosing the wrong billing curve creates steep overpayments as a portfolio grows from a single 40-unit rural lot to a 1,000-unit facility or a multi-site regional group. A low per-unit rate with no cap looks inexpensive at 75 units, yet costs far more than a capped per-unit plan past 421.4 units per site. Conversely, a flat per-facility rate eliminates unit-count anxiety at a single large property while multiplying quickly across three smaller satellite lots.",
+        "This guide compares every verified 2026 public rate card side by side, models exact monthly and annual totals at 40, 75, 100, 150, 250, 295, 421, 500, and 1,000 units across 1 to 3 facilities, isolates optional website and payment-gateway fees, and lists the exact questions to put in front of quote-only incumbents including Storable, SiteLink by Storable, storEDGE, Tenant Inc. Hummingbird, Cubby, Easy Storage Solutions, and Storage Commander."
+      ],
+      "bullets": [
+        "Per-unit with a monthly facility floor: Unit Trac bills $0.70/unit/mo with a $30/facility minimum and no setup or contract requirement; below 42.9 units per site, operators pay the $30 floor.",
+        "Per-unit with a monthly facility cap: QuikStor bills $1/unit/mo capped at $295/facility/mo for unlimited units; Unit Trac and QuikStor cross exactly at 421.4 units per facility ($295 / $0.70).",
+        "Flat per-facility rate: Storage Facility Creator charges $75/facility/mo flat with unlimited users and online move-ins, becoming cheaper than Unit Trac above 107.1 units per site and cheaper than QuikStor above 75 units per site.",
+        "Scaled starting-tier per facility: Storeganise starts at $90/mo per facility and scales upward based on total locations and a unit-count slider, so 500-unit and 1,000-unit budgets require direct calculator checks rather than using the $90 floor.",
+        "Transaction pass-through with paid website add-ons: CCStorage offers $0/mo core software using tenant-paid processing, then charges $99/mo for Website + Local Boost or $249/mo for full SEO, plus a $299 setup fee.",
+        "Quote-only commercial suites: Storable, SiteLink by Storable, storEDGE, Tenant Inc. Hummingbird, Cubby, Easy Storage Solutions, and Storage Commander do not publish public USD rate cards and price through tailored demos or sales proposals."
+      ],
+      "table": {
+        "headers": ["Vendor", "Category", "Billing Model", "Published 2026 USD Rate", "Floor / Cap / Setup", "Optional Published Add-Ons"],
+        "rows": [
+          ["Unit Trac", "facility-mgmt", "Per-unit (with floor)", "$0.70/unit/mo", "$30/facility min; no setup/contract", "Gate add-on $30/gate/mo; Premium Website & SEO $50/mo"],
+          ["QuikStor", "facility-mgmt", "Per-unit (with cap)", "$1.00/unit/mo", "$295/facility cap (unlimited units)", "Optional WordPress site $25/facility/mo"],
+          ["Storage Facility Creator", "facility-mgmt", "Flat per-facility", "$75/facility/mo", "Unlimited users & online move-ins", "None published in rate card"],
+          ["Storeganise", "facility-mgmt", "Per-facility starting tier", "From $90/facility/mo", "Scales by locations & unit slider", "Slider determines tier above starting price"],
+          ["CCStorage", "facility-mgmt", "Freemium / pass-through", "$0/mo core software", "Tenant-paid processing; $299 setup", "Website + Local Boost $99/mo; full SEO $249/mo"],
+          ["Storagely", "websites-auctions", "Website starting tier", "From $99/mo", "Marketing website plans only", "Paired separately with core management software"],
+          ["Authorize.net", "billing-ops", "Gateway benchmark", "$25/mo gateway fee", "2.9% + $0.30 card, or $0.10 + $0.10 batch", "Standalone processor/gateway reference"]
+        ]
+      }
+    },
+    {
+      "heading": "How the Catalog Splits Between Published Rate Cards and Quote-Only Suites",
+      "paragraphs": [
+        "Transparency in self-storage software pricing remains uneven. Within the 152 verified entries in the UnitThrush catalog on 2026-12-25, 22 products are commercial with published rates, 18 are freemium with published tiers, 16 are clean-SPDX open-source repositories modeled at $0 license cost, and 96 operate on quote-only terms. Across categories, the catalog covers 32 facility-management platforms, 29 gate, lock, and security vendors, 27 website and auction products, 48 billing and site-operations tools, and 16 open-source asset and operations repositories.",
+        "That distribution matters during budgeting. Operators who rely exclusively on legacy trade-show referrals often receive only quote-only proposals, leaving them without an anchor price per unit or per facility. Benchmarking every custom quote against Unit Trac ($0.70/unit/mo), QuikStor ($1.00/unit/mo capped at $295), Storage Facility Creator ($75/facility/mo), Storeganise (from $90/facility/mo), and CCStorage ($0 core plus optional $99/mo or $249/mo web packages) immediately reveals whether a bundled suite charges extra for marketing sites, processing markups, or seat limits.",
+        "Note that open-source repositories in the catalog focus on adjacent operational functions—such as billing ledgers, asset tagging, e-signatures, email newsletters, and help desks—rather than turnkey self-storage rent rolls with lien notices and gate controllers. When comparing total cost of ownership, keep core property management separate from website hosting, payment gateways, SMS reminders, and physical gate hardware."
+      ],
+      "bullets": [
+        "Total verified catalog items: 152 (22 commercial, 18 freemium, 16 open-source, 96 quote-only).",
+        "Modeled USD pricing count: 40 commercial and freemium vendors have verified public 2026 USD rates (56 modeled items when counting the 16 open-source repos at $0 license).",
+        "Core facility-management split: 32 listed vendors, of which 5 publish clear USD pricing directly on their public pricing pages and 27 rely on sales quotes or custom demos.",
+        "Always check whether a published rate applies per facility or per company account—Unit Trac's $30 minimum, QuikStor's $295 cap, Storage Facility Creator's $75 flat fee, and Storeganise's $90 starting figure all operate per facility."
+      ]
+    },
+    {
+      "heading": "Single-Site Worked Scenarios: 40 to 1,000 Units Compared",
+      "paragraphs": [
+        "Testing one facility across ten unit counts shows how sharply each billing curve bends. At 40 units, Unit Trac's raw calculation (40 × $0.70 = $28.00) falls below its $30/facility minimum, so the operator pays $30.00/mo ($360.00/yr). That floor ends at 42.9 units (43 units bills $30.10/mo). Meanwhile, QuikStor starts slightly higher at $40.00/mo ($480.00/yr) for 40 units and climbs dollar for dollar until reaching its $295.00/mo cap at exactly 295 units.",
+        "Storage Facility Creator charges $75.00/mo ($900.00/yr) flat regardless of unit count. At 40 units it costs more than double Unit Trac's $30.00 floor, yet by 75 units it ties QuikStor exactly at $75.00/mo, and above 107.1 units (108 units = $75.60 on Unit Trac) it undercuts every other paid core platform on a published-rate basis. Storeganise starts at $90.00/mo ($1,080.00/yr) for a small facility, matching Unit Trac near 128.6 units only if Storeganise remained at its starting tier; because Storeganise scales with its unit-count slider, operators should obtain the exact slider price above the smallest unit brackets.",
+        "CCStorage displays $0.00/mo for core software when tenants absorb processing fees, making it difficult to compare directly on software license alone. An operator adding CCStorage Website + Local Boost pays $99.00/mo recurring ($1,188.00/yr in Year 2+) plus the $299.00 one-time setup fee ($1,487.00 in Year 1), excluding any tenant-paid processing amounts. Upgrading to CCStorage full SEO lifts the recurring website charge to $249.00/mo ($2,988.00/yr recurring, or $3,287.00 in Year 1 with one $299 setup fee).",
+        "The signature crossover occurs between Unit Trac and QuikStor at 421.4 units per site ($295 / $0.70 = 421.4286). At 421 units, Unit Trac bills $294.70/mo ($3,536.40/yr)—just $0.30/mo under QuikStor's $295.00/mo cap ($3,540.00/yr). One extra unit changes the winner: at 422 units, Unit Trac bills $295.40/mo ($3,544.80/yr), $0.40/mo above QuikStor. By 500 units, Unit Trac reaches $350.00/mo ($4,200.00/yr), costing $55.00/mo ($660.00/yr) more than QuikStor. At 1,000 units, Unit Trac hits $700.00/mo ($8,400.00/yr)—$405.00/mo ($4,860.00/yr) higher than QuikStor's $295.00/mo cap."
+      ],
+      "table": {
+        "headers": ["Units (1 Site)", "Unit Trac ($/mo | $/yr)", "QuikStor ($/mo | $/yr)", "Storage Facility Creator ($/mo | $/yr)", "Storeganise Start* ($/mo)", "CCStorage Web+Local** ($/mo | Yr 1)", "Unit Trac minus QuikStor ($/mo)"],
+        "rows": [
+          ["40", "$30.00 | $360.00", "$40.00 | $480.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "-$10.00"],
+          ["75", "$52.50 | $630.00", "$75.00 | $900.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "-$22.50"],
+          ["100", "$70.00 | $840.00", "$100.00 | $1,200.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "-$30.00"],
+          ["150", "$105.00 | $1,260.00", "$150.00 | $1,800.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "-$45.00"],
+          ["250", "$175.00 | $2,100.00", "$250.00 | $3,000.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "-$75.00"],
+          ["295", "$206.50 | $2,478.00", "$295.00 | $3,540.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "-$88.50"],
+          ["421", "$294.70 | $3,536.40", "$295.00 | $3,540.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "-$0.30"],
+          ["422", "$295.40 | $3,544.80", "$295.00 | $3,540.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "+$0.40"],
+          ["500", "$350.00 | $4,200.00", "$295.00 | $3,540.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "+$55.00"],
+          ["1,000", "$700.00 | $8,400.00", "$295.00 | $3,540.00", "$75.00 | $900.00", "$90.00+", "$99.00 | $1,487.00", "+$405.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Multi-Site Portfolios: 2 Sites, 3 Sites, and Asymmetric Unit Mixes",
+      "paragraphs": [
+        "Unit count alone does not determine the bill once an operator manages multiple locations. Both Unit Trac's $30 minimum and QuikStor's $295 cap apply per facility, not across the combined portfolio. As a result, a 1,000-unit business housed at one flagship property pays dramatically different software fees than the same 1,000 units spread evenly across three smaller properties.",
+        "Compare 1,000 total units across three layouts. On a single 1,000-unit site, QuikStor caps at $295.00/mo ($3,540.00/yr) while Unit Trac charges $700.00/mo ($8,400.00/yr). Split evenly across 2 sites of 500 units each, QuikStor doubles to $590.00/mo ($7,080.00/yr), still beating Unit Trac's $700.00/mo by $110.00/mo ($1,320.00/yr). Split evenly across 3 sites of roughly 333.3 units each, however, QuikStor climbs to $885.00/mo ($10,620.00/yr, because every site hits the $295 cap), reversing the outcome so Unit Trac ($700.00/mo, or $8,400.00/yr) is now $185.00/mo ($2,220.00/yr) cheaper!",
+        "Asymmetric portfolios create an even sharper blend of floor and cap effects. Consider a 3-site regional operator totaling 1,000 units distributed as 40 units (rural annex), 260 units (suburban yard), and 700 units (urban flagship). Under Unit Trac, Site A hits the $30.00 floor (40 × $0.70 = $28.00 raised to $30.00), Site B pays $182.00, and Site C pays $490.00—totaling $702.00/mo ($8,424.00/yr). Under QuikStor, Site A pays $40.00, Site B pays $260.00, and Site C hits the $295.00 cap—totaling $595.00/mo ($7,140.00/yr), saving $107.00/mo ($1,284.00/yr) compared with Unit Trac.",
+        "Storage Facility Creator demonstrates the most predictable multi-site slope among flat-rate options: $150.00/mo ($1,800.00/yr) for 2 facilities and $225.00/mo ($2,700.00/yr) for 3 facilities, regardless of how unevenly units are divided. Storeganise starts at $180.00/mo+ across 2 facilities and $270.00/mo+ across 3 facilities before unit-slider adjustments, while CCStorage Website + Local Boost multiplies at $198.00/mo (2 sites) and $297.00/mo (3 sites) before confirming whether setup ($299) is charged per facility or once per account."
+      ],
+      "table": {
+        "headers": ["Portfolio Layout", "Units per Site", "Unit Trac ($/mo)", "QuikStor ($/mo)", "Storage Facility Creator ($/mo)", "Storeganise Start* ($/mo)", "CCStorage Web+Local** ($/mo)"],
+        "rows": [
+          ["2 sites | 150 units", "75 / 75", "$105.00", "$150.00", "$150.00", "$180.00+", "$198.00"],
+          ["2 sites | 300 units", "150 / 150", "$210.00", "$300.00", "$150.00", "$180.00+", "$198.00"],
+          ["2 sites | 500 units", "250 / 250", "$350.00", "$500.00", "$150.00", "$180.00+", "$198.00"],
+          ["2 sites | 842 units", "421 / 421", "$589.40", "$590.00", "$150.00", "$180.00+", "$198.00"],
+          ["2 sites | 1,000 units", "500 / 500", "$700.00", "$590.00", "$150.00", "$180.00+", "$198.00"],
+          ["3 sites | 150 units", "50 / 50 / 50", "$105.00", "$150.00", "$225.00", "$270.00+", "$297.00"],
+          ["3 sites | 300 units", "100 / 100 / 100", "$210.00", "$300.00", "$225.00", "$270.00+", "$297.00"],
+          ["3 sites | 1,000 units (even)", "333.3 each", "$700.00", "$885.00", "$225.00", "$270.00+", "$297.00"],
+          ["3 sites | 1,000 units (skewed)", "40 / 260 / 700", "$702.00", "$595.00", "$225.00", "$270.00+", "$297.00"],
+          ["3 sites | 1,500 units", "500 / 500 / 500", "$1,050.00", "$885.00", "$225.00", "$270.00+", "$297.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Transaction Pass-Through, Rental Websites, and Payment-Gateway Fees",
+      "paragraphs": [
+        "Core management software never operates alone in a revenue-generating facility. Prospective tenants discover storage units online, reserve or move in from a mobile browser, and pay monthly rent by card or bank transfer. Comparing a $75/mo flat platform against a $0/mo tenant-paid-processing platform without tracking website and payment fees leads to distorted spreadsheets.",
+        "CCStorage's $0/mo core software relies on tenant-paid processing rather than a monthly license invoice. Operators should verify the exact tenant-facing fee schedule, local state rules governing surcharging or convenience fees, and whether any tenants migrate away to competitors that absorb card fees. As an independent public gateway benchmark, Authorize.net lists a $25/mo gateway fee plus either 2.9% + $0.30 per card transaction (bundled) or $0.10 per gateway transaction plus a $0.10 daily batch fee (gateway-only, layered on a separate merchant processor). Those Authorize.net figures are NOT CCStorage rates; they illustrate why processing terms frequently exceed core software license invoices at 250 to 1,000 units.",
+        "Website add-ons also vary widely. QuikStor offers an optional WordPress site for $25/facility/mo. Unit Trac lists Premium Website & SEO at $50/mo. Storagely—a dedicated self-storage marketing website vendor—starts at $99/mo. CCStorage charges $99/mo for Website + Local Boost or $249/mo for full SEO, alongside its $299 setup charge. Budget-conscious operators who handle custom landing pages separately sometimes pair Webflow ($15/mo Basic or $25/mo CMS billed yearly) or Framer ($10/mo Basic or $30/mo Pro billed yearly; extra editors $20/mo) with embedded rental links from their core software."
+      ],
+      "table": {
+        "headers": ["Add-On Product", "Vendor Role", "Published Monthly Rate", "Setup / Extra Terms", "Annual Recurring (1 Site)"],
+        "rows": [
+          ["QuikStor WordPress Site", "Optional PMS website", "$25/facility/mo", "Confirm hosting/domain terms", "$300.00/yr"],
+          ["Unit Trac Premium Website & SEO", "Optional PMS website + SEO", "$50/mo", "No setup/contract stated on core", "$600.00/yr"],
+          ["CCStorage Website + Local Boost", "Website & local visibility", "$99/mo", "$299 setup fee (core $0)", "$1,188.00/yr (+$299 Yr 1)"],
+          ["CCStorage Full SEO", "Expanded SEO marketing tier", "$249/mo", "$299 setup fee (core $0)", "$2,988.00/yr (+$299 Yr 1)"],
+          ["Storagely (starting plan)", "Dedicated storage website", "From $99/mo", "Verify site count & integration", "From $1,188.00/yr"],
+          ["Webflow Basic / CMS", "General landing-page builder", "$15/mo | $25/mo (yearly)", "Free tier available for drafts", "$180.00/yr | $300.00/yr"],
+          ["Framer Basic / Pro", "General landing-page builder", "$10/mo | $30/mo (yearly)", "Extra editors $20/mo; free subdomain", "$120.00/yr | $360.00/yr"],
+          ["Authorize.net Gateway", "Payment-gateway benchmark", "$25/mo gateway fee", "2.9%+$0.30 card OR $0.10+$0.10 batch", "$300.00/yr + tx fees"]
+        ]
+      }
+    },
+    {
+      "heading": "Crossover Thresholds and Operator Decision Matrix",
+      "paragraphs": [
+        "Every single-site pricing decision comes down to a handful of exact arithmetic breakpoints. Plotting your current unit count alongside planned expansion phases (for example, adding a second building or Phase 2 drive-up row in 18 months) prevents migrating software mid-growth. Remember that unit count changes inside a per-unit vendor bill happen automatically, whereas flat-site plans stay stable until you add an entirely new facility address.",
+        "For single-site operators below 107 units, Unit Trac produces the lowest published recurring core fee ($30.00 floor up to 42.9 units, climbing smoothly to $74.90 at 107 units). At 108 units ($75.60), Storage Facility Creator's $75.00/mo flat fee moves into first place on core software price alone—assuming its feature set covers your online move-ins, reporting, and preferred gate/payment integrations. Between 422 and 1,000+ units at a single site, QuikStor's $295.00/mo cap beats Unit Trac by an ever-wider margin ($0.40/mo at 422 units, $55.00/mo at 500 units, and $405.00/mo at 1,000 units), while Storage Facility Creator remains $75.00/mo if flat-rate simplicity meets your operational checklist.",
+        "Before choosing solely on license price, calculate total effective monthly cost including website add-ons, gate automation fees ($30/gate/mo on Unit Trac), payment processing pass-through or absorption, and staff training time. A $25/mo difference in software fee is smaller than one vacant 10×10 unit, so online move-in conversion and reliable autopay collection routinely outweigh minor license savings."
+      ],
+      "table": {
+        "headers": ["Threshold (Units per Facility)", "Exact Formula", "What Changes at This Breakpoint", "Lower-Priced Published Option"],
+        "rows": [
+          ["42.9 units/site", "$30 / $0.70 = 42.86", "Unit Trac leaves its $30/facility minimum floor", "Unit Trac ($30.00 floor below 43; $30.10 at 43)"],
+          ["75.0 units/site", "$75 / $1.00 = 75.00", "QuikStor ($1/unit) equals Storage Facility Creator ($75 flat)", "Unit Trac ($52.50) below both"],
+          ["90.0 units/site", "$90 / $1.00 = 90.00", "QuikStor equals Storeganise starting floor ($90/mo)", "Unit Trac ($63.00) or SFC ($75.00)"],
+          ["107.1 units/site", "$75 / $0.70 = 107.14", "Unit Trac passes Storage Facility Creator's $75 flat rate", "SFC ($75.00) above 107 units (if features fit)"],
+          ["128.6 units/site", "$90 / $0.70 = 128.57", "Unit Trac passes Storeganise's $90 starting floor*", "SFC ($75.00); verify Storeganise unit slider"],
+          ["141.4 units/site", "$99 / $0.70 = 141.43", "Unit Trac passes CCStorage Web+Local ($99/mo + $299 setup)", "SFC ($75.00) or CCStorage (if pass-through fits)"],
+          ["295.0 units/site", "$295 / $1.00 = 295.00", "QuikStor hits its $295/facility/mo maximum cap", "Unit Trac ($206.50) or SFC ($75.00)"],
+          ["421.4 units/site", "$295 / $0.70 = 421.43", "Unit Trac crosses QuikStor's $295/facility/mo cap", "QuikStor ($295.00) beats Unit Trac at 422+ units"]
+        ]
+      }
+    },
+    {
+      "heading": "Benchmarking Quote-Only Enterprise and Mid-Market Suites",
+      "paragraphs": [
+        "Most well-known North American self-storage platforms—including Storable, SiteLink by Storable (with SiteLink myHub and SiteLink Corporate), storEDGE, Tenant Inc. Hummingbird, Cubby, Easy Storage Solutions, and Storage Commander—keep pricing behind a custom quote. That does not mean those suites are overpriced or unsuitable; large portfolios frequently rely on them for integrated call centers, revenue-management hooks, multi-site corporate reporting, and broad hardware integrations.",
+        "Without public rate cards, however, operators face opaque renewal clauses and bundled add-on fees. Treat the verified published figures in this guide ($30 floor, $75 flat, $90 starting, $295 cap, and $0 core pass-through) as your baseline scorecard. During every sales demo, request an itemized 24-month written proposal that splits core management software, payment processing rates, tenant-insurance commissions or fees, marketing website hosting, gate integration fees, SMS credits, setup/migration charges, and annual price-escalation caps."
+      ],
+      "bullets": [
+        "Ask whether per-unit billing counts total built units, rentable units only, or occupied units—vacant units billed at 100% raise effective cost during lease-up.",
+        "Confirm whether autopay ACH and card processing require an exclusive captive merchant processor, and compare the written schedule against standalone gateway benchmarks like Authorize.net ($25/mo + 2.9% + $0.30 card, or $0.10 + $0.10 gateway-only).",
+        "Separate onboarding, data migration, and website launch fees from Year 2 recurring charges so Year 1 spikes do not hide behind introductory discounts.",
+        "Verify contract length, cancellation notice windows, and data-export ownership (tenant ledgers, payment tokens, and signed lease PDFs) before signing.",
+        "Check statutory disclaimers: software templates for late notices, lien filings, or auctions never substitute for state-specific legal review."
+      ],
+      "table": {
+        "headers": ["Quote-Only Vendor", "Catalog Pricing Status", "Official Verified URL", "Key Line Items to Request in Writing"],
+        "rows": [
+          ["Storable", "Quote required", "https://www.storable.com", "Bundle breakdown (PMS, payments, website, insurance, call center)"],
+          ["SiteLink by Storable", "Quote required", "https://www.sitelink.com", "Core SiteLink vs myHub/Corporate tiers, gate fee, eSign fee"],
+          ["storEDGE", "Quote required", "https://www.storedge.com", "Software + website bundle, setup fee, renewal cap"],
+          ["Tenant Inc. Hummingbird", "Quote required", "https://www.tenantinc.com", "Per-site vs per-unit fee, Noke/kiosk/website add-ons"],
+          ["Cubby", "Quote required", "https://www.cubbystorage.com", "Base fee, voice/SMS usage, payment-processing schedule"],
+          ["Easy Storage Solutions", "Quote required", "https://www.storageunitsoftware.com", "Unit tiers, website/SEO package, merchant exclusivity"],
+          ["Storage Commander", "Quote required", "https://www.storagecommander.com/pricing", "Cloud vs desktop terms, gate integration, migration quote"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what exact unit count does QuikStor become cheaper than Unit Trac?",
+      "a": "On a single facility, Unit Trac ($0.70/unit/mo) and QuikStor ($1.00/unit/mo capped at $295/facility/mo) cross at exactly 421.4 units per site ($295 / $0.70 = 421.4286). At 421 units, Unit Trac costs $294.70/mo ($0.30/mo under QuikStor). At 422 units, Unit Trac costs $295.40/mo ($0.40/mo over QuikStor), and the monthly savings from QuikStor's cap widen to $55.00/mo at 500 units and $405.00/mo at 1,000 units."
+    },
+    {
+      "q": "Is a $0/mo core platform like CCStorage truly free to run?",
+      "a": "No software stack operates at zero total cost. CCStorage lists $0/mo for core software using tenant-paid processing, which shifts payment-processing fees onto tenants rather than issuing a monthly software license invoice. Operators who also buy Website + Local Boost pay $99/mo plus a $299 setup fee ($1,487.00 in Year 1), and full SEO costs $249/mo plus setup. Always confirm tenant-paid processing rules in your jurisdiction before choosing this model."
+    },
+    {
+      "q": "Does Storeganise stay at $90/mo when a facility grows to 500 or 1,000 units?",
+      "a": "No—treat $90/mo per facility strictly as Storeganise's published starting tier. Its public pricing page scales monthly fees based on total locations and a unit-count slider, so operators modeling 250, 500, or 1,000 units should run their exact counts inside Storeganise's pricing slider or request a written quote."
+    },
+    {
+      "q": "Why can 1,000 units cost more on QuikStor across 3 sites than on 1 site?",
+      "a": "Because QuikStor's $295/facility/mo cap resets at each facility address. One 1,000-unit site pays $295.00/mo ($3,540.00/yr). Three equal sites of roughly 333.3 units each exceed 295 units and therefore each pay the $295.00 cap, totaling $885.00/mo ($10,620.00/yr)—$185.00/mo higher than Unit Trac's $700.00/mo ($8,400.00/yr) for the same 1,000 total units."
+    },
+    {
+      "q": "How do optional marketing websites affect total published software spend?",
+      "a": "Website packages frequently rival or exceed core software fees on smaller properties. QuikStor's optional WordPress site adds $25/facility/mo, Unit Trac's Premium Website & SEO adds $50/mo, Storagely starts at $99/mo, and CCStorage adds $99/mo for Website + Local Boost or $249/mo for full SEO (plus $299 setup). Operators using standalone landing-page builders can benchmark Webflow ($15 or $25/mo yearly) or Framer ($10 or $30/mo yearly)."
+    },
+    {
+      "q": "Do self-storage software suites include legal compliance for liens, auctions, or PCI-DSS?",
+      "a": "No software rate card provides legal advice, underwriting approval, or statutory certification. Built-in templates for late notices, auctions, or tenant protection programs are workflow aids only—not lien-law, eviction, or auction legal advice, tenant insurance underwriting advice, fire or hazardous-goods certification, or PCI-DSS sign-off. Consult qualified local attorneys, insurers, and compliance assessors."
+    },
+    {
+      "q": "Why are Storable, SiteLink, storEDGE, and Tenant Inc. missing dollar figures?",
+      "a": "None of those vendors publish an open USD rate table on their public websites as of 2026-12-25. They price through custom demos and sales proposals that bundle or separate software, websites, payments, gate controls, and optional insurance programs. Use the published benchmarks in this guide to normalize every quote onto a 24-month total-cost worksheet."
+    }
+  ],
+  "sources": [
+    { "label": "Unit Trac Official Pricing", "url": "https://www.unittrac.com/pricing" },
+    { "label": "QuikStor Self-Storage Software Pricing", "url": "https://quikstor.com/self-storage-management-software-pricing" },
+    { "label": "Storage Facility Creator Official Site", "url": "https://www.storagefacilitycreator.com/" },
+    { "label": "Storeganise Official Pricing", "url": "https://storeganise.com/pricing" },
+    { "label": "CCStorage Official Pricing", "url": "https://www.ccstorage.com/pricing" },
+    { "label": "Storagely Official Pricing", "url": "https://storagely.io/pricing/" },
+    { "label": "Authorize.net Official Pricing", "url": "https://www.authorize.net/sign-up/pricing.html" },
+    { "label": "Webflow Official Pricing", "url": "https://webflow.com/pricing" },
+    { "label": "Framer Official Pricing", "url": "https://www.framer.com/pricing" },
+    { "label": "Storable Official Site", "url": "https://www.storable.com" },
+    { "label": "SiteLink by Storable Official Site", "url": "https://www.sitelink.com" },
+    { "label": "storEDGE Official Site", "url": "https://www.storedge.com" },
+    { "label": "Tenant Inc. Hummingbird Official Site", "url": "https://www.tenantinc.com" },
+    { "label": "Cubby Official Site", "url": "https://www.cubbystorage.com" },
+    { "label": "Easy Storage Solutions Official Site", "url": "https://www.storageunitsoftware.com" },
+    { "label": "Storage Commander Official Pricing", "url": "https://www.storagecommander.com/pricing" }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "slug": "open-source-storage-inventory-and-billing-audit-2026",
+  "title": "开源自助仓储库存与计费软件许可审计报告（2026）",
+  "subtitle": "逐一核查 27 个 GitHub 仓库的 SPDX 许可与活跃度：16 个入选目录项目（182,192 星）、2 个因缺本地配图未入库项目、1 个因医疗范围剔除项目、8 个许可或停更剔除项目，以及与 2026 商业 SaaS 的权衡对比。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅供软件定价信息参考，不构成留置权法、清退迁离或拍卖法律意见，不构成租户保险承保建议，不构成消防或危险品仓储认证，也不构成 PCI-DSS 合规签核。",
+  "sections": [
+    {
+      "heading": "一、审计方法与 27 个仓库分类统计",
+      "paragraphs": [
+        "开源软件常被当作商业自助仓储订阅的免费替代方案，但常见名录往往存在两个硬伤：一是把自定义条款或混杂许可的项目误标成标准开源许可，二是把早已停更的老旧项目或不相关的行业软件混在一起。针对 UnitThrush 目录（共 152 条一对一核验记录：商业付费 22 款、免费增值 18 款、开源 16 款、询价制 96 款），我们于 2026-12-25 对 27 个候选 GitHub 仓库完成复核，累计星标 498,079 个。",
+        "所有候选仓库进入视觉目录前都要依次经过四道检查：第一，具备可识别的标准 SPDX 许可标识（剔除 GitHub 标为 NOASSERTION 或自定义条款的项目）；第二，处于未归档状态且近期仍有代码提交（剔除自 2024 年后再无更新的项目）；第三，服务于自助仓储经营人群的库存、维护、沟通、文档、客服或计费需求（剔除无关的临床医疗软件）；第四，已完成成对的本地图标与预览图采集。",
+        "最终共有 16 个仓库全部通过并进入目录（合计 182,192 星，按 $0 授权费计入）。另有 2 个许可清晰的活跃仓库（合计 93,569 星），仅因自动采集缺少成对本地图标与预览图而未入视觉目录。1 个仓库（5,724 星）因属于临床与电子病历医疗软件被剔除。其余 8 个仓库（合计 216,594 星）因缺乏标准 SPDX 许可或长期停更而被剔除。"
+      ],
+      "table": {
+        "headers": [
+          "审计分类",
+          "仓库数量",
+          "合计星标",
+          "目录处理结论"
+        ],
+        "rows": [
+          [
+            "通过核验并入选的清晰 SPDX 仓库",
+            "16",
+            "182,192",
+            "纳入 152 条视觉目录（授权费按 $0 计）"
+          ],
+          [
+            "因缺少本地配图跳过的清晰 SPDX 仓库",
+            "2",
+            "93,569",
+            "通过许可与活跃检查，仅因缺图标+预览图未入库"
+          ],
+          [
+            "因领域规则剔除的医疗仓库",
+            "1",
+            "5,724",
+            "临床与电子病历医疗软件，与自助仓储无关"
+          ],
+          [
+            "因许可或停更剔除的仓库",
+            "8",
+            "216,594",
+            "7 个 NOASSERTION/自定义许可 + 1 个自 2024-08-10 停更"
+          ],
+          [
+            "审计候选总计",
+            "27",
+            "498,079",
+            "截至 2026-12-25 全部核对完毕"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "二、全部 16 个入选的清晰 SPDX 仓库（182,192 星）",
+      "paragraphs": [
+        "下表完整列出 16 个已入选目录的仓库：全部未归档、拥有标准 SPDX 许可标识、最近代码提交日期介于 2026-12-17 至 2026-12-25 之间，且在 UnitThrush 中按 $0 软件授权费列示。其中有 8 个项目在 2026-12-25 当天仍有提交记录，覆盖邮件群发、文档协作、备件库存、开票与工单客服等常见环节。",
+        "经营者必须清楚：$0 授权费仅指源代码没有商业订阅账单，并不代表部署、运维、安全更新、备份恢复以及税务与法律合规本身没有成本。第 3 节与第 8 节将分别说明许可义务以及对比 2026 商业 SaaS 公开价格时的实际取舍。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "GitHub 星标",
+          "SPDX 许可",
+          "最近提交",
+          "自助仓储适用环节"
+        ],
+        "rows": [
+          [
+            "knadh/listmonk",
+            "24,845",
+            "AGPL-3.0",
+            "2026-12-25",
+            "租户邮件简报、调价公告与群发通知"
+          ],
+          [
+            "krayin/laravel-crm",
+            "24,424",
+            "MIT",
+            "2026-12-21",
+            "商业租户线索跟进与企业客户记录管理"
+          ],
+          [
+            "docmost/docmost",
+            "22,740",
+            "AGPL-3.0",
+            "2026-12-24",
+            "门店操作手册、换锁流程与入职说明知识库"
+          ],
+          [
+            "netbox-community/netbox",
+            "22,208",
+            "Apache-2.0",
+            "2026-12-24",
+            "多门店网络、无线 AP、摄像头与 IP 设备登记"
+          ],
+          [
+            "docusealco/docuseal",
+            "19,409",
+            "AGPL-3.0",
+            "2026-12-21",
+            "自托管电子签名，处理补充协议与内部表单"
+          ],
+          [
+            "grokability/snipe-it",
+            "15,426",
+            "AGPL-3.0",
+            "2026-12-21",
+            "自助机、平板、推车、电脑与钥匙等资产台账"
+          ],
+          [
+            "grocy/grocy",
+            "9,809",
+            "MIT",
+            "2026-12-20",
+            "清洁耗材库存与周期性门店维护任务清单"
+          ],
+          [
+            "inventree/InvenTree",
+            "8,257",
+            "MIT",
+            "2026-12-25",
+            "挂锁、锁芯与卷帘门五金件的结构化库存管理"
+          ],
+          [
+            "sysadminsmedia/homebox",
+            "8,221",
+            "AGPL-3.0",
+            "2026-12-17",
+            "适合小型单门店的轻量设备登记与二维码整理"
+          ],
+          [
+            "zammad/zammad",
+            "6,230",
+            "AGPL-3.0",
+            "2026-12-23",
+            "多渠道租户客服与工单处理系统"
+          ],
+          [
+            "killbill/killbill",
+            "5,917",
+            "Apache-2.0",
+            "2026-12-24",
+            "面向开发团队的周期订阅与按量计费引擎"
+          ],
+          [
+            "useplunk/plunk",
+            "5,689",
+            "AGPL-3.0",
+            "2026-12-25",
+            "触发式事务邮件与事件通知流程"
+          ],
+          [
+            "freescout-help-desk/freescout",
+            "4,744",
+            "AGPL-3.0",
+            "2026-12-25",
+            "轻量共享邮箱，处理前台租户日常咨询"
+          ],
+          [
+            "Part-DB/Part-DB-server",
+            "1,894",
+            "AGPL-3.0",
+            "2026-12-25",
+            "闸机电机、控制板与键盘配件编号记录库"
+          ],
+          [
+            "benjaminjonard/koillection",
+            "1,373",
+            "MIT",
+            "2026-12-25",
+            "简洁的门店物资与参考资料分类登记工具"
+          ],
+          [
+            "SolidInvoice/SolidInvoice",
+            "1,006",
+            "MIT",
+            "2026-12-25",
+            "适合商业/B2B 仓储客户的轻量开票工具"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "三、SPDX 许可分布：MIT、Apache-2.0 与 AGPL-3.0 差异",
+      "paragraphs": [
+        "在 16 个入选仓库中，AGPL-3.0 无论按数量还是星标占比都居首位：共 9 个仓库、109,198 星（约占 59.9%）；MIT 共 5 个仓库、44,869 星（约占 24.6%）；Apache-2.0 共 2 个仓库、28,125 星（约占 15.4%）。百分比按保留一位小数四舍五入显示。",
+        "对于直接部署官方原版仅供门店内部使用的经营者，日常感知差异不大；但只要涉及修改源代码或面向外部客户通过网络提供服务，MIT 和 Apache-2.0 属于较宽松的许可，而 AGPL-3.0 会在网络访问场景下触发源码公开义务。本段仅为一般信息说明，修改或对外托管自建版本前务必由执业律师审核具体许可义务。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可类型",
+          "入选数量",
+          "合计星标",
+          "部署时的实务注意事项（非法律意见）"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "9",
+            "109,198",
+            "二次修改并对外通过网络提供服务前，须请律师核查源码提供义务。"
+          ],
+          [
+            "MIT",
+            "5",
+            "44,869",
+            "较为宽松的标准许可，部署或改动时保留版权及许可声明即可。"
+          ],
+          [
+            "Apache-2.0",
+            "2",
+            "28,125",
+            "较为宽松且包含明确专利条款，需保留规定内的署名与通知文件。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "四、按仓储业务分工映射，以及开源软件暂不覆盖的边界",
+      "paragraphs": [
+        "如果按自助仓储的日常工作来拆分，这 16 个入选仓库更像是五组独立的后台工具，而不是一套可以直接替换门店管理软件的全能平台。提前认清这个边界，能避免投入大量开发时间却仍无法满足当地租赁与合规需求。"
+      ],
+      "bullets": [
+        "邮件与租户通知（2 款）：knadh/listmonk（24,845 星，AGPL-3.0）处理简报与公告群发；useplunk/plunk（5,689 星，AGPL-3.0）面向事件触发的事务邮件。",
+        "客户跟进、内部手册与电子签名（3 款）：krayin/laravel-crm（24,424 星，MIT）跟进企业与车队仓储客户；docmost/docmost（22,740 星，AGPL-3.0）整理保存操作规程与培训材料；docusealco/docuseal（19,409 星，AGPL-3.0）承担自托管电子签名。",
+        "资产、网络与维修备件库存（7 款）：netbox-community/netbox（22,208 星，Apache-2.0）管理网络、无线 AP 和摄像头设备；grokability/snipe-it（15,426 星，AGPL-3.0）登记门店硬件资产；grocy/grocy（9,809 星，MIT）、inventree/InvenTree（8,257 星，MIT）、sysadminsmedia/homebox（8,221 星，AGPL-3.0）、Part-DB/Part-DB-server（1,894 星，AGPL-3.0）和 benjaminjonard/koillection（1,373 星，MIT）覆盖锁具、耗材、配件与站点物品记录。",
+        "租户客服工单（2 款）：zammad/zammad（6,230 星，AGPL-3.0）支持多渠道工单；freescout-help-desk/freescout（4,744 星，AGPL-3.0）提供轻巧的共享邮箱体验。",
+        "周期计费与开票（2 款）：killbill/killbill（5,917 星，Apache-2.0）为研发团队提供计费引擎；SolidInvoice/SolidInvoice（1,006 星，MIT）满足轻量商业客户开票需求。",
+        "上述 16 个仓库均不直接替代以下核心能力：现成的仓位平面图线上入住、品牌智能闸机和蓝牙锁控制接口、各州留置权法与清退迁离及拍卖合规流程、租户保险承保方案、消防或危险品仓储认证，以及 PCI-DSS 合规签核。"
+      ]
+    },
+    {
+      "heading": "五、两个因缺少本地配图跳过的清晰 SPDX 仓库（93,569 星）",
+      "paragraphs": [
+        "为了保证 152 条视觉目录卡片每条都有完整的本地图标与预览图，两个本身非常活跃且许可清晰的仓库未能进入视觉目录。这两个项目都通过了标准 SPDX 许可与未归档检查，最近提交日期均为 2026-12-25，仅仅是因为自动化采集阶段缺少成对的本地图标和预览图而被跳过。",
+        "对于具备运维能力的技术团队，这两者仍值得单独关注：calcom/cal.diy 可对应看仓预约需求（商业版 Cal.com 定价为 Teams $12/用户/月、Organizations $28/用户/月）；frappe/erpnext 则基于 GPL-3.0 提供较完整的企业资源管理能力，适合已配备专职工程师维护的多门店集团。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "GitHub 星标",
+          "SPDX 许可",
+          "最近提交",
+          "未入视觉目录原因"
+        ],
+        "rows": [
+          [
+            "calcom/cal.diy",
+            "51,089",
+            "MIT",
+            "2026-12-25",
+            "许可清晰且活跃，仅因缺少成对本地图标与预览图跳过"
+          ],
+          [
+            "frappe/erpnext",
+            "42,480",
+            "GPL-3.0",
+            "2026-12-25",
+            "许可清晰且活跃，仅因缺少成对本地图标与预览图跳过"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "六、因领域规则剔除的医疗仓库：openemr/openemr",
+      "paragraphs": [
+        "在广域 GitHub 检索阶段，我们曾遇到一个采用 GPL-3.0 且十分活跃的项目：openemr/openemr（5,724 星，SPDX: GPL-3.0，最近提交 2026-12-25）。虽然它的开源许可与提交活跃度都满足条件，但我们主动将其从 UnitThrush 中剔除。",
+        "原因是目录坚持单一仓储经营者人群与严格的业务边界：openemr/openemr 属于临床与电子病历（EHR）医疗软件，与自助仓储出租、闸机门锁、租户计费或设施维护毫无关系。把临床医疗软件放进仓储采购目录会误导读者，也会引入超出本站范围的医疗健康领域内容。"
+      ]
+    },
+    {
+      "heading": "七、全部 8 个因许可或停更剔除的仓库（216,594 星）",
+      "paragraphs": [
+        "GitHub 上不少知名度很高的商业开源项目并未通过我们的自动化标准许可或活跃度检查。下表列出全部 8 个剔除仓库（合计 216,594 星）：其中 7 个因采用自定义条款、双许可或混杂目录条款而在 GitHub 接口中返回 NOASSERTION（缺少单一标准 SPDX 标识），另有 1 个（crater-invoice-inc/crater）虽然使用 AGPL-3.0，但自 2024-08-10 起再无代码提交。",
+        "必须说明一项常见误区：NOASSERTION 并不一定等于闭源或绝对不可用，它只代表自动化工具无法确认单一标准 SPDX 许可。如果某家仓储经营者确实打算评估 twentyhq/twenty、odoo/odoo、metabase/metabase、formbricks/formbricks、invoiceninja/invoiceninja、akaunting/akaunting 或 Shelf-nu/shelf.nu，部署前必须由律师逐字核查对应仓库的许可全文以及社区版与企业版目录边界。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "GitHub 星标",
+          "记录许可状态",
+          "最近提交",
+          "审计剔除原因"
+        ],
+        "rows": [
+          [
+            "twentyhq/twenty",
+            "62,706",
+            "NOASSERTION",
+            "2026-12-25",
+            "缺少标准 SPDX 许可（NOASSERTION/自定义条款）"
+          ],
+          [
+            "odoo/odoo",
+            "56,680",
+            "NOASSERTION",
+            "2026-12-25",
+            "缺少标准 SPDX 许可（NOASSERTION/自定义条款）"
+          ],
+          [
+            "metabase/metabase",
+            "51,121",
+            "NOASSERTION",
+            "2026-12-25",
+            "缺少标准 SPDX 许可（NOASSERTION/自定义条款）"
+          ],
+          [
+            "formbricks/formbricks",
+            "13,444",
+            "NOASSERTION",
+            "2026-12-25",
+            "缺少标准 SPDX 许可（NOASSERTION/自定义条款）"
+          ],
+          [
+            "invoiceninja/invoiceninja",
+            "10,789",
+            "NOASSERTION",
+            "2026-12-25",
+            "缺少标准 SPDX 许可（NOASSERTION/自定义条款）"
+          ],
+          [
+            "akaunting/akaunting",
+            "10,411",
+            "NOASSERTION",
+            "2026-12-18",
+            "缺少标准 SPDX 许可（NOASSERTION/自定义条款）"
+          ],
+          [
+            "crater-invoice-inc/crater",
+            "8,366",
+            "AGPL-3.0",
+            "2024-08-10",
+            "仓库长期停更（自 2024 年起无提交）"
+          ],
+          [
+            "Shelf-nu/shelf.nu",
+            "3,077",
+            "NOASSERTION",
+            "2026-12-24",
+            "缺少标准 SPDX 许可（NOASSERTION/自定义条款）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "八、自托管定性成本权衡与 2026 商业 SaaS 价格对比",
+      "paragraphs": [
+        "客观看待开源方案时，不能随意编造虚假的云服务器月费或人工报价。因为实际的自托管开销高度取决于冗余要求、备份频率、安全更新节奏、邮件送达率维护以及团队是否已有运维工程师。因此下表只使用 UnitThrush 已核验的 2026 商业 SaaS 挂牌美元价，搭配定性的自托管责任对比。",
+        "另外需要诚实说明：在目录内的 40 款公开美元定价商业软件中，并没有独立的通用商业 CRM 对标项，因此 krayin/laravel-crm（24,424 星，MIT）在表格中不强行搭配外部虚构价格。"
+      ],
+      "table": {
+        "headers": [
+          "业务环节",
+          "清晰 SPDX 候选项目（$0 授权）",
+          "2026 已核验商业 SaaS 价格参考",
+          "定性自托管取舍说明"
+        ],
+        "rows": [
+          [
+            "邮件营销与通知",
+            "knadh/listmonk（AGPL-3.0）；useplunk/plunk（AGPL-3.0）",
+            "Brevo：$9/月或 $97/年（折合 $8.08/月）；Std $18/月。Mailchimp：250 人免费，Ess $13、Std $20、Prem $350",
+            "需自行接入发信通道、处理退信、维护 SPF/DKIM/DMARC 记录并监控发信信誉。"
+          ],
+          [
+            "操作手册与知识库",
+            "docmost/docmost（AGPL-3.0）",
+            "Notion：个人免费；Plus $10/席位/月；Business $20/席位/月",
+            "内部使用停机风险低，但仍需配置自动备份、证书续期与版本升级测试。"
+          ],
+          [
+            "电子签名",
+            "docusealco/docuseal（AGPL-3.0）",
+            "Docusign：Personal $11/月、Std $30、Bus Pro $45。PandaDoc：免费 5 份、Starter $19/$35、Bus $49/$65",
+            "可避免按席位递增费用；需请律师核验签署记录留存与当地电子签有效性。"
+          ],
+          [
+            "租户客服工单",
+            "zammad/zammad（AGPL-3.0）；freescout-help-desk/freescout（AGPL-3.0）",
+            "Zendesk：$19/$55/$115 每坐席。Help Scout：Std $25/$30、Plus $45/$54。Crisp：Mini $45、Ess $95 定额",
+            "省下随坐席扩张的订阅费；需维护收发邮件稳定性、垃圾过滤与安全补丁。"
+          ],
+          [
+            "资产与备件库存",
+            "snipe-it、InvenTree、netbox、grocy、homebox、Part-DB、koillection",
+            "Sortly：100 件免费；Adv 年付 $24（月付 $49）；Ultra 年付 $74（月付 $149）。Airtable：$20/$45 每用户",
+            "非直接收款工具停机压力较小，仍需定期备份数据库并配置二维码打印流程。"
+          ],
+          [
+            "计费与开票",
+            "killbill/killbill（Apache-2.0）；SolidInvoice/SolidInvoice（MIT）",
+            "Xero：$27/$59/$97。Authorize.net：$25/月+2.9%+$0.30（或 $0.10+$0.10）。核心管理：$30 起至 $295 封顶+",
+            "自建风险最高：牵涉高可用、税费规则、账目核对与 PCI-DSS 合规压力。"
+          ],
+          [
+            "看仓预约（未入视觉库）",
+            "calcom/cal.diy（MIT，51,089 星）",
+            "Cal.com：$12/$28。Calendly：$10/$16。Acuity：$16/$20 起。Setmore：$5/$12。SavvyCal：$10/$12",
+            "相比商业软件的免费个人档，自托管额外增加了日历同步凭证的维护工作。"
+          ],
+          [
+            "客户线索 CRM",
+            "krayin/laravel-crm（MIT，24,424 星）",
+            "40 款公开美元定价商业软件中无独立 CRM 对标项",
+            "适合跟进企业车队与长期大客户线索；依赖团队持续录入与 PHP 环境维护。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "九、选型建议：混合组合还是全套商业 SaaS",
+      "paragraphs": [
+        "很少有自助仓储经营者适合把全部环节都搬上自托管服务器；但反过来，配备技术人员的多门店公司，确实可以有选择地把低风险内部工具换成清晰 SPDX 的开源项目，减缓按人头订阅费的快速增长。",
+        "下面按三种门店规模给出务实的选择方向，重点看团队维护能力，而不盲目追求 GitHub 星标数。"
+      ],
+      "bullets": [
+        "100 仓位单门店业主：优先采用全套商业或免费增值 SaaS。善用 Homebase、Setmore、Mailchimp（250 人内）、Sortly（100 件内）、Slack、Notion 与 PandaDoc（每月 5 份内）的免费档，既能压低固定月费，也不必自己处理安全补丁和宕机恢复。",
+        "250 仓位成长门店（无专职工程师）：核心管理软件、Authorize.net（$25/月网关费）、短信催缴和 Xero 记账建议保留托管商业服务。仅当已有外部技术顾问代为运维服务器时，才可考虑先把内部手册（docmost/docmost）或资产登记（grokability/snipe-it 或 sysadminsmedia/homebox）迁至自托管。",
+        "3 门店及以上区域运营方（有专职 IT）：推荐采用混合方案。收租扣款、闸机联动、短信通知与涉及各州法律条款的租赁流程继续留在有服务支持的商业平台；而多坐席费用增长较快的内部工具，如 listmonk、docmost、freescout/zammad、snipe-it 或 netbox，则可按需评估自托管。",
+        "慎重对待自建计费引擎：虽然 killbill/killbill（5,917 星，Apache-2.0）与 SolidInvoice/SolidInvoice（1,006 星，MIT）仍保持活跃更新，但替代成熟仓储计费系统会带来繁重的测试、核账、税务、法律与支付合规责任。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "本次审计一共复核了多少个开源仓库？最终入选目录几个？",
+      "a": "截至 2026-12-25，共复核 27 个 GitHub 仓库、合计 498,079 个星标。其中 16 个许可清晰且持续更新的仓库（182,192 星）入选 152 条视觉目录；2 个许可清晰仓库因缺本地配图跳过；1 个因属于医疗软件剔除；8 个因许可非标准 SPDX 或自 2024 年停更被剔除。"
+    },
+    {
+      "q": "calcom/cal.diy 和 frappe/erpnext 许可清晰，为什么没有出现在视觉目录里？",
+      "a": "calcom/cal.diy（51,089 星，MIT，最近提交 2026-12-25）和 frappe/erpnext（42,480 星，GPL-3.0，最近提交 2026-12-25）均通过了许可与活跃度检查。它们未进入 152 条目录，唯一原因是自动化本地图片采集时缺少成对的图标与预览图。"
+    },
+    {
+      "q": "openemr/openemr 使用 GPL-3.0 且仍在更新，为什么要剔除？",
+      "a": "openemr/openemr（5,724 星，GPL-3.0，最近提交 2026-12-25）属于临床与电子病历医疗软件，与自助仓储业务无关。为保持本站仅服务于自助仓储经营人群且避免引入医疗软件范围，我们主动将其剔除。"
+    },
+    {
+      "q": "twentyhq/twenty 和 odoo/odoo 标为 NOASSERTION，是否意味着不能使用？",
+      "a": "不是。NOASSERTION 表示 GitHub 无法将仓库许可文件匹配到单一标准 SPDX 标识，常见于自定义条款、双许可或社区与企业混合目录。这 7 个项目（twentyhq/twenty、odoo/odoo、metabase/metabase、formbricks/formbricks、invoiceninja/invoiceninja、akaunting/akaunting、Shelf-nu/shelf.nu）在商业部署前均需人工交由律师审阅许可原文。"
+    },
+    {
+      "q": "crater-invoice-inc/crater 也是 AGPL-3.0，为什么被剔除了？",
+      "a": "crater-invoice-inc/crater（8,366 星，AGPL-3.0）的最近代码提交停留在 2024-08-10。由于自 2024 年起再无更新，它未通过活跃度筛选，不适合作为现役计费开票软件推荐。"
+    },
+    {
+      "q": "listmonk、docmost、docuseal、snipe-it 等 AGPL-3.0 项目允许门店内部使用吗？",
+      "a": "本文仅为一般信息参考，不构成法律意见。入选的 16 个仓库中有 9 个采用 AGPL-3.0（合计 109,198 星），主要需在二次修改并通过网络对外提供服务时关注源码公开义务。具体部署方式请提前咨询执业律师。"
+    },
+    {
+      "q": "为什么本文没有给出自托管云服务器的美元月费？",
+      "a": "与公开挂牌的商业 SaaS 不同，实际自托管成本高度取决于容灾级别、备份策略、人工维护时间、发信通道费与安全投入。为避免编造虚假价格，本文仅以 $0 授权费对比已核验的 2026 商业 SaaS 美元定价，并说明定性维护负担。"
+    },
+    {
+      "q": "使用开源自托管软件是否可以替代法律审核或 PCI-DSS 合规签核？",
+      "a": "不可以。开源软件仅提供技术工具能力，绝不能替代留置权法、清退迁离或拍卖法律意见，不构成租户保险承保建议，不构成消防或危险品仓储认证，也不构成 PCI-DSS 合规签核。"
+    }
+  ],
+  "sources": [
+    { "label": "knadh/listmonk（GitHub）", "url": "https://github.com/knadh/listmonk" },
+    { "label": "krayin/laravel-crm（GitHub）", "url": "https://github.com/krayin/laravel-crm" },
+    { "label": "docmost/docmost（GitHub）", "url": "https://github.com/docmost/docmost" },
+    { "label": "netbox-community/netbox（GitHub）", "url": "https://github.com/netbox-community/netbox" },
+    { "label": "docusealco/docuseal（GitHub）", "url": "https://github.com/docusealco/docuseal" },
+    { "label": "grokability/snipe-it（GitHub）", "url": "https://github.com/grokability/snipe-it" },
+    { "label": "grocy/grocy（GitHub）", "url": "https://github.com/grocy/grocy" },
+    { "label": "inventree/InvenTree（GitHub）", "url": "https://github.com/inventree/InvenTree" },
+    { "label": "sysadminsmedia/homebox（GitHub）", "url": "https://github.com/sysadminsmedia/homebox" },
+    { "label": "zammad/zammad（GitHub）", "url": "https://github.com/zammad/zammad" },
+    { "label": "killbill/killbill（GitHub）", "url": "https://github.com/killbill/killbill" },
+    { "label": "useplunk/plunk（GitHub）", "url": "https://github.com/useplunk/plunk" },
+    { "label": "freescout-help-desk/freescout（GitHub）", "url": "https://github.com/freescout-help-desk/freescout" },
+    { "label": "Part-DB/Part-DB-server（GitHub）", "url": "https://github.com/Part-DB/Part-DB-server" },
+    { "label": "benjaminjonard/koillection（GitHub）", "url": "https://github.com/benjaminjonard/koillection" },
+    { "label": "SolidInvoice/SolidInvoice（GitHub）", "url": "https://github.com/SolidInvoice/SolidInvoice" },
+    { "label": "Brevo 官方定价", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Notion 官方定价", "url": "https://www.notion.so/pricing" },
+    { "label": "Docusign 官方定价", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "Sortly 官方定价", "url": "https://www.sortly.com/pricing/" },
+    { "label": "Xero 美国定价", "url": "https://www.xero.com/us/pricing-plans/" },
+    { "label": "Authorize.net 官方定价", "url": "https://www.authorize.net/sign-up/pricing.html" }
+  ]
+}

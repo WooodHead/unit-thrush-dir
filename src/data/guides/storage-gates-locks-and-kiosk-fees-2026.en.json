@@ -1,0 +1,204 @@
+{
+  "slug": "storage-gates-locks-and-kiosk-fees-2026",
+  "title": "Smart Gates, Locks, Wi-Fi & Kiosk Add-On Cost Guide (2026)",
+  "subtitle": "Separating published recurring software fees for gate automation and cloud Wi-Fi from quote-only smart-lock, access-controller, and kiosk hardware programs.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. All published USD rates reflect publicly posted vendor rate cards verified on 2026-12-25. Hardware prices, trenching, electrical work, keypad mounting, kiosk cabinets, and monitoring contracts for quote-only vendors are intentionally NOT estimated here—always request site-specific written proposals. This guide is NOT lien-law, eviction, or auction legal advice, tenant insurance underwriting advice, fire or hazardous-goods storage certification, or PCI-DSS sign-off.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Published Recurring Add-Ons vs Quote-Only Hardware",
+      "paragraphs": [
+        "Core management software represents only part of the recurring technology bill at an automated or unmanned self-storage facility. Once an operator connects motorized perimeter gates, electronic unit locks, lobby intercoms, cloud Wi-Fi captive portals, or self-service rental kiosks, monthly software add-ons stack on top of the base property-management invoice—often alongside separate hardware capital expenditures and maintenance contracts.",
+        "Across the 29 verified gate, lock, and security vendors in the UnitThrush catalog as of 2026-12-25, only 3 published recurring software rates appear directly on vendor pricing pages: Unit Trac Gate Automation ($30/gate/mo as an add-on to Unit Trac core software), IronWifi ($13/AP/mo with a $65/mo minimum for guest Wi-Fi, plus employee RADIUS Wi-Fi starting from $6.50/user/mo), and Spotipo (Starter $59/location/mo and Pro $79/location/mo for guest Wi-Fi capture and vouchers). The remaining 26 access-control, smart-lock, kiosk, and camera vendors—including Noke Smart Entry, PTI Security Systems, DaVinci Lock, OpenTech Alliance, INSOMNIAC Kiosks, SpiderDoor, Kisi, Salto KS, Verkada, Rhombus, UniFi Access, ButterflyMX, RemoteLock, Seam, and igloohome—price strictly by custom quote or hardware-dealer proposal.",
+        "This guide models every verified published recurring software rate across gate counts, access-point counts, and facility sizes, shows how those fees combine with core management platforms, and provides a zero-guesswork procurement framework for quote-only hardware and kiosk partners without fabricating sticker prices."
+      ],
+      "bullets": [
+        "Unit Trac Gate Automation: $30/gate/mo add-on billed on top of Unit Trac core ($0.70/unit/mo, $30/facility min); 1 gate costs $360/yr and 4 gates cost $1,440/yr in recurring software fees.",
+        "IronWifi Guest Wi-Fi: $13/AP/mo with a $65/mo minimum (equivalent to 5 APs); employee RADIUS Wi-Fi starts from $6.50/user/mo.",
+        "Spotipo Wi-Fi Portal: Starter $59/location/mo and Pro $79/location/mo for facility Wi-Fi capture and vouchers, flat per site regardless of AP count.",
+        "IronWifi vs Spotipo crossover: At 1 site with 1 to 5 APs, Spotipo Starter ($59) beats IronWifi's $65 minimum by $6/mo; at 6 APs, IronWifi ($78) nearly ties Spotipo Pro ($79); above 6 APs per site, flat per-location Spotipo stays cheaper than per-AP IronWifi.",
+        "No fabricated hardware quotes: Smart locks, gate keypads, retrofits, cabling, and unmanned kiosks from the 15 named quote-only partners require site walks and written dealer quotes."
+      ],
+      "table": {
+        "headers": ["Add-On Software", "Category", "Pricing Model", "Published 2026 USD Rate", "Minimum / Floor", "Annualized Unit Example"],
+        "rows": [
+          ["Unit Trac Gate Automation", "gates-locks", "Per gate add-on", "$30/gate/mo", "Requires Unit Trac core ($30/fac min)", "1 gate = $360/yr; 2 gates = $720/yr"],
+          ["IronWifi Guest Wi-Fi", "gates-locks", "Per access point", "$13/AP/mo", "$65/mo minimum (5 APs worth)", "5 APs = $780/yr; 8 APs = $1,248/yr"],
+          ["IronWifi Employee RADIUS", "gates-locks", "Per staff user", "From $6.50/user/mo", "Confirm if account min applies", "10 users = $780/yr; 20 users = $1,560/yr"],
+          ["Spotipo Starter", "gates-locks", "Flat per location", "$59/location/mo", "Per site (no AP multiplier)", "1 site = $708/yr; 3 sites = $2,124/yr"],
+          ["Spotipo Pro", "gates-locks", "Flat per location", "$79/location/mo", "Per site (no AP multiplier)", "1 site = $948/yr; 3 sites = $2,844/yr"]
+        ]
+      }
+    },
+    {
+      "heading": "Modeling Gate Automation and Facility Wi-Fi Scaling (1 to 15 APs, 1 to 4 Gates)",
+      "paragraphs": [
+        "Most storage properties operate between 1 and 4 motorized entry or exit gates. On Unit Trac, every connected gate adds a linear $30/mo ($360/yr) software integration fee: $30/mo for 1 gate, $60/mo for 2 gates, $90/mo for 3 gates, and $120/mo for 4 gates. Keep in mind that separate entry and exit controllers count distinctly if each requires its own gate connection—confirm with Unit Trac whether an entry/exit lane sharing one keypad counts as 1 gate or 2 gates before locking your budget.",
+        "Facility guest Wi-Fi serves two practical goals at modern self-storage sites: helping prospective tenants complete mobile move-ins inside metal buildings where cellular signals drop, and keeping office/staff tablets separated from tenant devices via RADIUS authentication. Comparing IronWifi and Spotipo shows why counting access points (APs) per site matters immediately.",
+        "Under IronWifi Guest Wi-Fi ($13/AP/mo, $65/mo minimum), 1 AP, 3 APs, and 5 APs all bill identically at $65.00/mo ($780.00/yr). Billing moves above the minimum starting at 6 APs ($78.00/mo, $936.00/yr), hitting $104.00/mo at 8 APs, $130.00/mo at 10 APs, and $195.00/mo at 15 APs. Under Spotipo, Starter ($59/location/mo) and Pro ($79/location/mo) do not multiply by AP count. For a large indoor climate-controlled building requiring 10 APs to cover every hallway, Spotipo Starter ($59/mo) saves $71.00/mo ($852.00/yr) compared with IronWifi ($130/mo), and Spotipo Pro ($79/mo) saves $51.00/mo ($612.00/yr). Conversely, if an operator pools multiple small 2-AP sites inside one IronWifi account (verify whether IronWifi bills the $65 minimum per account or per site), 4 total APs could bill $65/mo vs $118/mo on Spotipo Starter across 2 locations."
+      ],
+      "table": {
+        "headers": ["Scale Metric", "Unit Trac Gates ($/mo | $/yr)", "IronWifi Guest Wi-Fi ($/mo | $/yr)", "Spotipo Starter 1 Site ($/mo | $/yr)", "Spotipo Pro 1 Site ($/mo | $/yr)", "IronWifi Employee RADIUS* ($/mo)"],
+        "rows": [
+          ["1 gate / 1 AP / 5 users", "$30.00 | $360.00", "$65.00 min | $780.00", "$59.00 | $708.00", "$79.00 | $948.00", "$32.50"],
+          ["2 gates / 3 APs / 10 users", "$60.00 | $720.00", "$65.00 min | $780.00", "$59.00 | $708.00", "$79.00 | $948.00", "$65.00"],
+          ["3 gates / 5 APs / 15 users", "$90.00 | $1,080.00", "$65.00 min | $780.00", "$59.00 | $708.00", "$79.00 | $948.00", "$97.50"],
+          ["4 gates / 6 APs / 20 users", "$120.00 | $1,440.00", "$78.00 | $936.00", "$59.00 | $708.00", "$79.00 | $948.00", "$130.00"],
+          ["4 gates / 8 APs / 20 users", "$120.00 | $1,440.00", "$104.00 | $1,248.00", "$59.00 | $708.00", "$79.00 | $948.00", "$130.00"],
+          ["4 gates / 10 APs / 30 users", "$120.00 | $1,440.00", "$130.00 | $1,560.00", "$59.00 | $708.00", "$79.00 | $948.00", "$195.00"],
+          ["4 gates / 15 APs / 30 users", "$120.00 | $1,440.00", "$195.00 | $2,340.00", "$59.00 | $708.00", "$79.00 | $948.00", "$195.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Stacked Software Budgets: Combining Core PMS, Gates, Wi-Fi, and Website",
+      "paragraphs": [
+        "Budgeting each tool in isolation hides the true recurring software footprint of an automated site. Below we combine verified 2026 published fees across five realistic operating footprints: 100 units (1 site, 1 gate, 3 APs), 250 units (1 site, 2 gates, 5 APs), 500 units (1 site, 2 gates, 8 APs), 1,000 units across 2 equal sites of 500 units (4 gates total, 10 APs total), and a flagship 1,000-unit single site (4 gates, 10 APs).",
+        "Read the QuikStor and Storage Facility Creator columns carefully: neither vendor publishes a separate per-gate software surcharge inside its headline public rate card, so those stacks explicitly exclude any third-party gate-controller subscription you later attach (for example, PTI Security Systems, SpiderDoor, or OpenTech Alliance). On Unit Trac, by contrast, the $30/gate/mo integration fee IS published and included in every stack below, alongside an optional full-stack scenario that adds Unit Trac Premium Website & SEO ($50/mo) and Spotipo Pro ($79/location/mo).",
+        "Notice how sharply the stack tilts past 421.4 units per facility. At 100 units / 1 gate / 3 APs, Unit Trac core + gate + Spotipo Starter totals $159.00/mo ($1,908.00/yr)—cheaper than QuikStor core + WordPress site + Spotipo Starter ($184.00/mo, or $2,208.00/yr, even before any separate gate software fee). By 1,000 units on a single site with 4 gates and 10 APs, Unit Trac core + gates + IronWifi reaches $950.00/mo ($11,400.00/yr), whereas QuikStor core + WordPress site + IronWifi sits at $450.00/mo ($5,400.00/yr) before quoting the separate gate-controller software."
+      ],
+      "table": {
+        "headers": ["Operating Footprint", "UT Core + Gate + IronWifi ($/mo | $/yr)", "UT Core + Gate + Spotipo Starter ($/mo)", "UT Full Stack w/ Web + Spotipo Pro ($/mo)", "QS Core + Web + IronWifi* ($/mo)", "SFC Core + Spotipo Starter* ($/mo)"],
+        "rows": [
+          ["100 units | 1 site | 1 gate | 3 APs", "$165.00 | $1,980.00", "$159.00", "$229.00", "$190.00*", "$134.00*"],
+          ["250 units | 1 site | 2 gates | 5 APs", "$300.00 | $3,600.00", "$294.00", "$364.00", "$340.00*", "$134.00*"],
+          ["500 units | 1 site | 2 gates | 8 APs", "$514.00 | $6,168.00", "$469.00", "$539.00", "$424.00*", "$134.00*"],
+          ["1,000 units | 2 sites | 4 gates | 10 APs", "$950.00 | $11,400.00", "$938.00", "$1,078.00", "$770.00*", "$268.00*"],
+          ["1,000 units | 1 site | 4 gates | 10 APs", "$950.00 | $11,400.00", "$879.00", "$949.00", "$450.00*", "$134.00*"]
+        ]
+      }
+    },
+    {
+      "heading": "Quote-Only Self-Storage Gate, Smart-Lock, and Kiosk Specialists",
+      "paragraphs": [
+        "Purpose-built self-storage hardware ecosystems handle physical tasks that generic office access systems rarely cover out of the box—such as automatically locking out delinquent unit doors, cycling temporary move-in lock codes, syncing gate schedules with auction or lien statuses, and dispensing locks or collecting payments at unmanned rental kiosks. All six major storage-specific specialists verified in the UnitThrush catalog operate exclusively on custom quotes.",
+        "Never insert internet-forum rumors or outdated blog estimates as sticker prices for these platforms. Total investment depends heavily on unit count (door-level smart locks scale with every unit door, while perimeter gate controllers scale with lane count), retrofit versus new-construction wiring, cellular modem plans, keypad enclosures, and optional call-center coverage. When requesting proposals, separate upfront hardware and installation (one-time CapEx) from mandatory monthly cloud fees, support plans, cellular data, and per-lock software licenses (recurring OpEx)."
+      ],
+      "table": {
+        "headers": ["Specialist Vendor", "Pricing Status", "Verified Official URL", "Primary Hardware / System Scope", "Essential RFQ Questions"],
+        "rows": [
+          ["Noke Smart Entry", "Quote only", "https://www.janusintl.com/noke", "Self-storage smart entry & door-level access", "Per-door hardware vs recurring software; retrofit cabling; PMS compatibility"],
+          ["PTI Security Systems", "Quote only", "https://www.ptisecurity.com", "Storage gate access, keypads & security systems", "Controller/keypad quote; recurring cloud license; maintenance SLA"],
+          ["DaVinci Lock", "Quote only", "https://www.davincilock.com", "Smart overlock/unit-lock management system", "Unit lock purchase vs swap schedule; monthly software fee; replacement cost"],
+          ["OpenTech Alliance", "Quote only", "https://www.opentechalliance.com", "Access control, kiosks & storage automation suite", "Bundle vs standalone pricing; cellular/connectivity fee; call-center options"],
+          ["INSOMNIAC Kiosks", "Quote only", "https://www.opentechalliance.com/kiosks/", "Unmanned self-service rental & payment kiosks", "Upfront kiosk hardware/slab work; monthly support; card-reader compliance"],
+          ["SpiderDoor", "Quote only", "https://www.spiderdoor.com", "Storage gate keypad & mobile access control", "Keypad hardware cost; monthly fee per gate/site; PMS integration fee"]
+        ]
+      }
+    },
+    {
+      "heading": "Quote-Only Cloud Access Control, Smart Locks, and API Middleware",
+      "paragraphs": [
+        "Some modern storage operators—especially boutique indoor facilities, wine/business storage conversions, contractor-bay flex spaces, and developers building custom tenant portals—evaluate commercial cloud access-control platforms, keypad lock brands, or API middleware rather than legacy storage gate vendors. Nine such verified partners appear in our catalog under quote-only terms: Kisi, Salto KS, Verkada, Rhombus, UniFi Access, ButterflyMX, RemoteLock, Seam, and igloohome.",
+        "Because these platforms come from commercial real-estate and hospitality backgrounds, confirm two compatibility boundaries before requesting a bid. First, verify whether your core storage software maintains a native integration for automatic delinquency lockouts and immediate code revocation—otherwise staff must update two separate dashboards whenever a tenant misses rent. Second, confirm whether licenses are billed per door, per controller, per site, or per API-connected device, and whether multi-year SaaS prepayments are required to activate hardware."
+      ],
+      "table": {
+        "headers": ["Vendor", "Pricing Status", "Verified Official URL", "Catalog Focus", "Contract & Budgeting Check"],
+        "rows": [
+          ["Kisi", "Quote only", "https://www.getkisi.com", "Cloud door access control", "Per-door/per-site license term; controller hardware quote; API access tier"],
+          ["Salto KS", "Quote only", "https://www.saltoks.com", "Cloud smart-lock & access platform", "Per-lock subscription vs hardware bundle; dealer installation fee"],
+          ["Verkada", "Quote only", "https://www.verkada.com", "Cloud access & security platform", "1/3/5/10-yr license lock-in; camera/door pairing; replacement warranty"],
+          ["Rhombus", "Quote only", "https://www.rhombus.com", "Cloud physical security & access", "Annual license per camera/door; cloud retention tier; installer quote"],
+          ["UniFi Access", "Quote only", "https://ui.com/door-access", "Networked door access hardware", "Hardware kit quote; PoE switching/UPS budget; third-party PMS bridge"],
+          ["ButterflyMX", "Quote only", "https://butterflymx.com", "Smart intercom & entry access", "Intercom hardware & pedestal install; annual site fee; cellular plan"],
+          ["RemoteLock", "Quote only", "https://remotelock.com", "Cloud lock-access software", "Per-lock monthly/annual fee; supported smart-lock list; webhook limits"],
+          ["Seam", "Quote only", "https://www.seam.co", "Smart-lock & access API middleware", "Per-connected-device fee; custom developer engineering hours"],
+          ["igloohome", "Quote only", "https://www.igloohome.co", "PIN/mobile smart locks & keyboxes", "Hardware unit count & spare stock; battery swap schedule; API fee"]
+        ]
+      }
+    },
+    {
+      "heading": "Unmanned Facility Procurement Checklist: Avoiding Hidden Line Items",
+      "paragraphs": [
+        "Operators transitioning to remote or lightly staffed management often budget only for the gate keypad or kiosk cabinet and overlook recurring operating items that appear on month two. A disciplined procurement spreadsheet splits every technology expense into three buckets: published recurring software (which can be modeled accurately today from this guide), quote-only recurring subscriptions (dealer-supplied), and one-time physical construction or electrical expenses.",
+        "Also verify safety, emergency-access, and statutory boundaries separately from vendor pricing sheets. Fire-department emergency-access switches, motorized gate safety loops/photo-eyes, ADA kiosk reach requirements, local electrical permits, and hazardous-goods prohibitions require certified local contractors and inspectors—never software sales reps. Likewise, ensure any kiosk card-reader integration keeps cardholder data handling aligned with your payment processor's PCI-DSS guidance."
+      ],
+      "bullets": [
+        "Confirm connectivity backup: cellular failover SIM fees, power-loss battery backups, and local offline caching when fiber/ISP service drops.",
+        "Ask about hardware replacement terms: how long controller boards, keypads, touchscreens, and smart-lock batteries are covered under warranty, plus spare-part lead times.",
+        "Clarify delinquency sync rules: test whether an overdue rent invoice revokes gate/door codes automatically, and whether payment restores access in minutes rather than next-day batch jobs.",
+        "Separate camera retention fees: catalog video partners (Axis Communications, Hanwha Vision, Ubiquiti Protect, Eagle Eye Networks, Arcules, Verkada, Rhombus) are all quote-only—verify cloud storage days vs local NVR drives.",
+        "Protect against proprietary lock-in: confirm in writing that gate controllers, door hardware, or kiosk cabinets remain operable or reusable if you change property-management software later."
+      ],
+      "table": {
+        "headers": ["Budget Line Item", "Cost Type", "Published USD Available?", "Pricing Basis to Verify in Quote"],
+        "rows": [
+          ["Core gate software bridge", "Recurring OpEx", "Yes (Unit Trac: $30/gate/mo)", "Per lane vs per controller; bundled vs add-on fee"],
+          ["Facility guest Wi-Fi portal", "Recurring OpEx", "Yes (IronWifi & Spotipo)", "Per AP ($13, $65 min) vs per site ($59 / $79)"],
+          ["Staff Wi-Fi RADIUS auth", "Recurring OpEx", "Yes (IronWifi: from $6.50/user/mo)", "Active staff seat count; any account minimum"],
+          ["Smart unit locks & overlocks", "CapEx + OpEx", "No (Quote only)", "Hardware per door, spare pool, monthly lock license, battery plan"],
+          ["Motorized gate & keypad install", "CapEx + OpEx", "No (Quote only)", "Operators, safety loops, trenching, electrical, emergency-access switch"],
+          ["Unmanned rental kiosk", "CapEx + OpEx", "No (Quote only)", "Cabinet/slab/canopy, receipt printer, card reader, monthly support/call center"],
+          ["Cloud video & LPR cameras", "CapEx + OpEx", "No (Quote only)", "Camera count, retention days, PoE cabling, licensing renewal term"],
+          ["Custom lock API middleware", "OpEx + Eng", "No (Quote only)", "Per-device API fee plus internal/agency development hours"]
+        ]
+      }
+    },
+    {
+      "heading": "Rounding Out the 29-Vendor Gates, Locks & Security Catalog",
+      "paragraphs": [
+        "Beyond the 3 published-rate software tools and the 15 highlighted hardware and API partners above, the remaining 11 entries in the UnitThrush gates-locks catalog round out three supporting equipment niches—every single one verified as quote-only with no open USD rate card as of 2026-12-25. For legacy gate controllers and traditional commercial access hardware, the catalog lists DoorKing, Sentinel Systems, Digitech Systems, Brivo, and BearBox (listed under Janus International). For padlock and residential-style smart-lock programs used on smaller yards or interior offices, it includes Master Lock Vault and Yale Access.",
+        "For video surveillance paired with entry logs, five additional quote-only security brands appear alongside Verkada and Rhombus: Axis Communications, Hanwha Vision, Ubiquiti Protect, Eagle Eye Networks, and Arcules. Operators buying cameras together with gates should compare cloud-retention subscriptions against local network video recorder (NVR) storage across a full 5-year period, verify warranty durations, confirm whether camera exports accept standard video formats for incident documentation, and keep physical security cameras separate from core management software license totals.",
+        "Putting all 29 verified entries into one disciplined bidding template protects your budget from two common traps: treating a published software rate like Unit Trac's $30/gate/mo as if it covered motors and concrete, or accepting a turnkey dealer bundle without comparing its recurring monthly fees against published Wi-Fi and core PMS benchmarks. Request written 3-year and 5-year totals from at least two quote-only hardware dealers, record every per-door, per-gate, per-camera, and per-kiosk renewal fee explicitly, and confirm who owns the physical hardware and tenant access credentials if you switch vendors later."
+      ],
+      "bullets": [
+        "Additional verified quote-only gate & access brands: DoorKing, Sentinel Systems, Digitech Systems, Brivo, and BearBox (Janus International).",
+        "Additional verified quote-only lock brands: Master Lock Vault and Yale Access—verify battery cycles and PMS code-sync support before buying in bulk.",
+        "Additional verified quote-only camera brands: Axis Communications, Hanwha Vision, Ubiquiti Protect, Eagle Eye Networks, and Arcules—compare cloud retention years vs local NVR drives.",
+        "Always confirm total catalog counts stay consistent: 3 published-rate tools (Unit Trac Gate Automation, IronWifi, Spotipo) + 15 spotlighted quote-only partners + 11 supporting quote-only vendors = 29 verified gates-locks entries."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which self-storage gate, lock, or Wi-Fi tools actually publish USD prices in 2026?",
+      "a": "Out of the 29 verified gate, lock, and security vendors in the UnitThrush catalog as of 2026-12-25, only 3 publish public recurring software rates: Unit Trac Gate Automation ($30/gate/mo add-on), IronWifi ($13/AP/mo with a $65/mo minimum for guest Wi-Fi, plus employee RADIUS Wi-Fi from $6.50/user/mo), and Spotipo (Starter $59/location/mo, Pro $79/location/mo). All remaining 26 hardware, smart-lock, kiosk, and camera vendors require custom quotes."
+    },
+    {
+      "q": "When is Spotipo cheaper than IronWifi for storage-facility Wi-Fi?",
+      "a": "At a single facility, IronWifi's $65/mo minimum covers up to 5 APs ($13 × 5 = $65). Spotipo Starter ($59/location/mo) is $6/mo cheaper even at 1 to 5 APs. At 6 APs, IronWifi reaches $78/mo (almost tied with Spotipo Pro at $79/mo). At 8, 10, or 15 APs on one site, IronWifi bills $104, $130, or $195/mo, whereas Spotipo stays flat at $59/mo (Starter) or $79/mo (Pro) per location."
+    },
+    {
+      "q": "Why are no hardware prices listed for Noke Smart Entry, PTI Security Systems, or INSOMNIAC Kiosks?",
+      "a": "None of those vendors publish open USD hardware or subscription price sheets online. Final totals depend on physical site conditions (retrofitting vs new build, trenching, cellular coverage, door counts, and kiosk enclosures) plus dealer margins and support terms. Requesting a site-walk written quote prevents relying on outdated or fabricated estimates."
+    },
+    {
+      "q": "Does Unit Trac's $30/gate/mo include the physical gate keypad or motor?",
+      "a": "No. The $30/gate/mo rate listed on Unit Trac's pricing page is the recurring gate-automation software add-on billed alongside Unit Trac core management software ($0.70/unit/mo, $30/facility min). Motorized gate operators, keypads, wiring, safety loops, and installation labor must be budgeted separately through local gate contractors or hardware dealers."
+    },
+    {
+      "q": "Can generic cloud locks like Kisi, Salto KS, or RemoteLock replace storage-specific gate systems?",
+      "a": "Potentially for select indoor, wine, flex-bay, or boutique conversions—provided they integrate cleanly with your property-management software for automatic delinquency lockouts and immediate code revocation. Verify PMS integration depth, offline fallback behavior, and per-door subscription terms before choosing commercial office hardware over storage-native systems like Noke, PTI, or SpiderDoor."
+    },
+    {
+      "q": "What is the biggest hidden cost when budgeting an unmanned self-storage site?",
+      "a": "Recurring cellular/internet service, mandatory monthly cloud licenses per door or per kiosk, card-reader support plans, battery replacement cycles on wireless unit locks, and physical trenching/electrical permits frequently eclipse the headline software fee. Separating one-time CapEx from recurring OpEx across a 5-year worksheet exposes those totals before signing."
+    },
+    {
+      "q": "Does adding smart gates or kiosks satisfy fire-safety, lien, or PCI-DSS rules?",
+      "a": "No. This guide is strictly an informational software pricing reference—not lien-law, eviction, or auction legal advice, tenant insurance underwriting advice, fire or hazardous-goods storage certification, or PCI-DSS sign-off. Verify fire-department access switches, hazardous-goods rules, lien lockout timelines, and kiosk payment handling with qualified local authorities and compliance professionals."
+    }
+  ],
+  "sources": [
+    { "label": "Unit Trac Official Pricing", "url": "https://www.unittrac.com/pricing" },
+    { "label": "IronWifi Official Pricing", "url": "https://www.ironwifi.com/pricing/" },
+    { "label": "Spotipo Official Pricing", "url": "https://www.spotipo.com/pricing-latest" },
+    { "label": "QuikStor Self-Storage Software Pricing", "url": "https://quikstor.com/self-storage-management-software-pricing" },
+    { "label": "Storage Facility Creator Official Site", "url": "https://www.storagefacilitycreator.com/" },
+    { "label": "Noke Smart Entry (Janus International)", "url": "https://www.janusintl.com/noke" },
+    { "label": "PTI Security Systems Official Site", "url": "https://www.ptisecurity.com" },
+    { "label": "DaVinci Lock Official Site", "url": "https://www.davincilock.com" },
+    { "label": "OpenTech Alliance Official Site", "url": "https://www.opentechalliance.com" },
+    { "label": "INSOMNIAC Kiosks (OpenTech Alliance)", "url": "https://www.opentechalliance.com/kiosks/" },
+    { "label": "SpiderDoor Official Site", "url": "https://www.spiderdoor.com" },
+    { "label": "Kisi Official Site", "url": "https://www.getkisi.com" },
+    { "label": "Salto KS Official Site", "url": "https://www.saltoks.com" },
+    { "label": "Verkada Official Site", "url": "https://www.verkada.com" },
+    { "label": "Rhombus Official Site", "url": "https://www.rhombus.com" },
+    { "label": "UniFi Access Official Site", "url": "https://ui.com/door-access" },
+    { "label": "ButterflyMX Official Site", "url": "https://butterflymx.com" },
+    { "label": "RemoteLock Official Site", "url": "https://remotelock.com" },
+    { "label": "Seam Official Site", "url": "https://www.seam.co" },
+    { "label": "igloohome Official Site", "url": "https://www.igloohome.co" }
+  ]
+}

@@ -1,0 +1,8 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: true
+minimumReleaseAgeExclude:
+  - '@fontsource-variable/inter@6.0.0'
+  - '@fontsource-variable/plus-jakarta-sans@6.0.0'
+  - '@fontsource/jetbrains-mono@6.0.0'

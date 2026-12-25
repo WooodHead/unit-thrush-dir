@@ -1,0 +1,563 @@
+{
+  "slug": "storage-websites-sms-and-billing-stack-2026",
+  "title": "Self-Storage Websites, SMS & Billing Stack Costs (2026)",
+  "subtitle": "Verified 2026 USD pricing for 35+ companion tools outside the core management subscription, plus worked monthly budgets for 100-unit, 250-unit, and 3-site operators.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. NOT lien-law, eviction, or auction legal advice, tenant insurance underwriting advice, fire or hazardous-goods storage certification, or PCI-DSS sign-off.",
+  "sections": [
+    {
+      "heading": "1. Why Companion Software Often Exceeds Your Core Management Bill",
+      "paragraphs": [
+        "Most self-storage operators start budgeting by comparing the monthly subscription of their core facility management system. Across the UnitThrush catalog of 152 verified 1:1 entries (152 local logos, 152 local previews, and 152 manifest records), only 40 commercial and freemium vendors publish transparent public USD rate cards (22 commercial and 18 freemium), alongside 16 clean-SPDX open-source projects modeled at $0 license cost and 96 quote-only vendors.",
+        "Major quote-only platforms such as Storable, SiteLink by Storable, storEDGE, Tenant Inc. Hummingbird, Cubby, Easy Storage Solutions, Storage Commander, Noke Smart Entry, PTI Security Systems, OpenTech Alliance, and 86 other quote-only tools require direct sales pricing. Even among the 40 vendors with public USD rate cards, core management fees are frequently the smallest slice of the recurring software bill.",
+        "When you add a rental website, payment gateway fee, automated SMS reminders, outbound email, dedicated phone lines, e-signatures, accounting software, live chat or ticketing, staff shift scheduling, maintenance dispatch, and internal operations tools, companion software accounts for 63.6% to 83.6% of the fixed recurring budgets modeled in Section 8 of this guide. Checking those line items before signing an annual agreement prevents unexpected mid-year budget expansion."
+      ],
+      "bullets": [
+        "Core modeled facility-management anchors in our catalog: Unit Trac ($0.70/unit/mo, $30 minimum per facility, no setup fee or contract), Storeganise (starting at $90/mo per facility, scaling by locations and unit count slider), CCStorage ($0/mo core software with tenant-paid processing), QuikStor ($1/unit/mo capped at $295/facility/mo for unlimited units), and Storage Facility Creator ($75/facility/mo flat with unlimited users and online move-ins).",
+        "Core category breakdown across the 152 verified items: facility-mgmt (32), gates-locks (29), websites-auctions (27), billing-ops (48), and oss-facility (16).",
+        "Optional facility WiFi add-ons with public USD pricing are tracked separately from the baseline budgets below: IronWifi (Guest WiFi $13/AP/mo with a $65/mo minimum; employee RADIUS WiFi from $6.50/user/mo) and Spotipo (Starter $59/location/mo; Pro $79/location/mo for facility WiFi capture and vouchers).",
+        "Public vendor list prices reflect verified 2026 rates and exclude sales taxes, custom onboarding quotes, physical gate or kiosk hardware, and variable transaction volumes unless explicitly printed on the pricing page."
+      ]
+    },
+    {
+      "heading": "2. Rental Websites & Marketing Builders",
+      "paragraphs": [
+        "Your website handles two distinct jobs: ranking for local storage searches and converting unit shoppers into online move-ins. Self-storage operators typically choose between industry-specific website add-ons that bundle rental templates or local SEO services, and general-purpose visual site builders that trade lower recurring subscriptions for manual integration work.",
+        "Dedicated storage options sit between $25/facility/mo and $249/mo. At the low end, QuikStor offers an optional WordPress site for $25/facility/mo on top of its $1/unit/mo core platform. Unit Trac lists a Premium Website & SEO add-on for $50/mo alongside its $0.70/unit/mo core fee and $30/gate/mo gate add-on. Storagely begins at $99/mo for dedicated self-storage marketing website plans. CCStorage offers Website + Local Boost at $99/mo or full SEO at $249/mo on top of its $0/mo core software, though CCStorage also charges a $299 setup fee and relies on tenant-paid processing.",
+        "General-purpose builders lower the monthly hosting fee considerably. Framer provides a free subdomain, Basic at $10/mo billed yearly, Pro at $30/mo billed yearly, and extra editors at $20/mo. Webflow offers Basic at $15/mo billed yearly and CMS at $25/mo billed yearly for rental landing pages. Both work cleanly for brochure sites, facility maps, and policy pages, provided you embed or link to your rental widget without breaking mobile checkout or unit-availability accuracy."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Model / Billing",
+          "Verified 2026 USD Rate",
+          "Self-Storage Fit & Watchouts"
+        ],
+        "rows": [
+          [
+            "CCStorage",
+            "Freemium, per facility",
+            "$0/mo core; Website + Local Boost $99/mo; full SEO $249/mo; $299 setup",
+            "Tenant-paid processing offsets core fee; account for the one-time $299 setup fee in year-one cash flow."
+          ],
+          [
+            "Storagely",
+            "Commercial, per facility",
+            "Starting from $99/mo",
+            "Self-storage marketing website focus; confirm whether multi-site portfolios qualify for custom bundle quotes."
+          ],
+          [
+            "Unit Trac (add-on)",
+            "Commercial, add-on",
+            "Premium Website & SEO $50/mo (core $0.70/unit/mo, $30 min/fac)",
+            "No setup fee or contract on core plan; Gate add-on is priced separately at $30/gate/mo."
+          ],
+          [
+            "QuikStor (add-on)",
+            "Commercial, per facility",
+            "Optional WordPress site $25/facility/mo (core $1/unit/mo, $295 cap)",
+            "Low recurring add-on once you are already paying QuikStor core fees up to the $295/facility/mo cap."
+          ],
+          [
+            "Webflow",
+            "Freemium, flat tier",
+            "Basic $15/mo yearly; CMS $25/mo yearly",
+            "Strong design control for rental landing pages; CMS tier helps manage location and FAQ pages."
+          ],
+          [
+            "Framer",
+            "Freemium, flat tier",
+            "Free subdomain; Basic $10/mo yearly; Pro $30/mo yearly; extra editors $20/mo",
+            "Lowest entry cost for single-site marketing pages; extra editor seats add up for multi-person marketing teams."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Payment Gateways, Processing & Accounting Ledgers",
+      "paragraphs": [
+        "Every recurring monthly rent payment crosses both a payment gateway and an accounting ledger. Among public-rate payment gateways in the catalog, Authorize.net charges a $25/mo gateway fee plus either 2.9% + $0.30 per card transaction (all-in card processing) or $0.10 gateway-only plus $0.10 daily batch when paired with a separate merchant processor. Because transaction costs scale linearly with collected rent roll, fixed software budgets should always isolate the $25/mo gateway fee from variable percentage charges.",
+        "Operators with multiple LLCs or separate merchant accounts for individual facilities frequently carry one gateway fee per merchant account, which is why our 3-site regional budget in Section 8 allocates three separate $25/mo gateway fees ($75/mo fixed). Choosing a $0/mo core system like CCStorage shifts part of the processing burden to tenant-paid fees; verify state regulations and local consumer disclosures with qualified counsel before enabling surcharges or convenience fees. Neither this guide nor a gateway subscription constitutes PCI-DSS sign-off for your facility operations.",
+        "For bookkeeping and monthly close, Xero publishes three standard US list plans after any introductory promotion: Early at $27/mo, Growing at $59/mo, and Established at $97/mo. Moving from Early to Growing or Established generally reflects transaction volume, bank reconciliation needs, and multi-entity or expense complexity across locations."
+      ],
+      "bullets": [
+        "Isolate fixed vs variable payments: Budget Authorize.net at $25/mo per merchant account in fixed software spreadsheets, and model 2.9% + $0.30 per card (or $0.10 gateway-only + $0.10 daily batch) directly against expected rent-collection volume and your merchant contract.",
+        "Audit post-promo renewals: Xero's Early ($27/mo), Growing ($59/mo), and Established ($97/mo) figures reflect standard US list rates after introductory promotions expire, avoiding surprise renewals in month four or month seven.",
+        "Confirm native vs third-party gateway rules: Some core self-storage platforms require an approved payment processor or add convenience-fee splits before letting tenants pay via ACH or card."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Pricing Model",
+          "Verified 2026 USD Rate",
+          "Billing & Compliance Notes"
+        ],
+        "rows": [
+          [
+            "Authorize.net",
+            "Commercial, flat tier + usage",
+            "$25/mo gateway fee + 2.9% + $0.30 card (or $0.10 gateway-only + $0.10 daily batch)",
+            "Separate fixed gateway fees from variable card volume; does not constitute PCI-DSS sign-off."
+          ],
+          [
+            "Xero",
+            "Commercial, flat tier",
+            "Early $27/mo; Growing $59/mo; Established $97/mo (standard US list after promo)",
+            "Budget on post-promo standard list prices; step up tiers as multi-site accounting complexity grows."
+          ],
+          [
+            "CCStorage processing model",
+            "Tenant-paid model",
+            "$0/mo core software (tenant-paid processing)",
+            "Confirm merchant terms and applicable local fee-disclosure rules before passing processing fees to tenants."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. SMS Reminders, Email Campaigns & Facility Phone Lines",
+      "paragraphs": [
+        "Communication tools directly protect occupancy and cash flow by reducing late payments, confirming gate codes, answering inbound rental calls, and re-engaging former tenants. Pricing structures split sharply across SMS credit buckets, contact-tiered email plans, and per-user phone seats.",
+        "For SMS reminders, SlickText publishes five clear flat tiers: $29/mo (500 SMS), $49/mo (1,000 SMS), $79/mo (2,000 SMS), $129/mo (3,500 SMS), and $169/mo (5,000 SMS). SimpleTexting starts from $33.20/mo billed annually ($398.40/yr) for 6,000 credits, with extra credits priced at 5.5c each. Note the structural difference: an annual credit pool can serve a growing 250-unit site with seasonal delinquency reminders more predictably than stepping up across monthly message tiers, provided you monitor campaign volume and opt-in compliance.",
+        "For email newsletters, move-in sequences, and rate-change announcements, Brevo lists Starter at $9/mo or $97/yr ($8.08/mo effective) and Standard at $18/mo or $194/yr. Mailchimp offers a free tier up to 250 contacts, Essentials at $13/mo, Standard at $20/mo, and Premium at $350/mo. Small single-site facilities under 250 active contacts can begin on Mailchimp Free, while growing lists should watch the jump from Standard ($20/mo) to Premium ($350/mo) before committing long term.",
+        "Dedicated business phone lines separate personal cell numbers from facility coverage. Nextiva starts at Go $10/user/mo, Business $25/user/mo, and CX $75/user/mo. Quo (OpenPhone) lists Starter at $15/user/mo annual ($19 monthly), Business at $23/user/mo annual ($33 monthly), and Scale at $35/user/mo annual ($47 monthly). Dialpad sits higher for voice-driven sales teams: Sell/Voice Essentials at $39/user/mo, Advanced at $59/user/mo, and Contact Center Essentials at $89/user/mo."
+      ],
+      "table": {
+        "headers": [
+          "Channel",
+          "Vendor",
+          "Verified 2026 USD Tiers",
+          "Sizing & Billing Watchouts"
+        ],
+        "rows": [
+          [
+            "SMS reminders",
+            "SlickText",
+            "$29/mo (500); $49/mo (1,000); $79/mo (2,000); $129/mo (3,500); $169/mo (5,000)",
+            "Predictable monthly message caps; check average texts per tenant during late-payment cycles."
+          ],
+          [
+            "SMS reminders",
+            "SimpleTexting",
+            "From $33.20/mo billed annually ($398.40/yr) for 6,000 credits; extra 5.5c each",
+            "Annual commitment unlocks lower base entry; track overage credits at 5.5c each during heavy outreach."
+          ],
+          [
+            "Email marketing",
+            "Brevo",
+            "Starter $9/mo or $97/yr ($8.08/mo eff.); Standard $18/mo or $194/yr",
+            "Strong entry cost for automated move-in follow-ups and tenant policy updates."
+          ],
+          [
+            "Email marketing",
+            "Mailchimp",
+            "Free up to 250 contacts; Essentials $13/mo; Standard $20/mo; Premium $350/mo",
+            "Free tier suits tiny micro-sites; review contact retention rules to avoid unintended tier jumps."
+          ],
+          [
+            "Phone lines",
+            "Nextiva",
+            "Go $10/user/mo; Business $25/user/mo; CX $75/user/mo",
+            "Lowest entry per-user facility line; CX tier is aimed at high-volume call-center workflows."
+          ],
+          [
+            "Phone lines",
+            "Quo (OpenPhone)",
+            "Starter $15/user/mo annual ($19 mo); Business $23 ($33 mo); Scale $35 ($47 mo)",
+            "Annual billing saves $4 to $12/user/mo versus monthly across the three tiers."
+          ],
+          [
+            "Phone lines",
+            "Dialpad",
+            "Sell/Voice Essentials $39/user/mo; Advanced $59; Contact Center Essentials $89",
+            "Best suited for multi-site leasing desks requiring deeper call-center capabilities."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. E-Signatures & Tenant Support Desks",
+      "paragraphs": [
+        "Digital lease packets, vehicle-storage addenda, military exemptions, commercial tenant agreements, and lien-notice acknowledgments frequently rely on dedicated e-signature tools outside the core rental portal. Docusign lists Personal at $11/mo ($132/yr), Standard at $30/user/mo annual, and Business Pro at $45/user/mo annual. PandaDoc provides a free tier capped at 5 documents/mo, Starter at $19/seat/mo annual ($35 monthly), and Business at $49/seat/mo annual ($65 monthly).",
+        "Remember that software templates do not replace state-specific legal review. Self-storage lien laws, eviction timelines, and auction-notice formalities vary sharply by jurisdiction, so have local legal counsel review every rental contract and delinquency template before using e-signature automation.",
+        "For tenant inquiries across email, web chat, and gate-code troubleshooting, support tools split into per-agent seats versus flat workspace pricing. Zendesk lists Support Team at $19/agent/mo annual, Suite Team at $55/agent/mo, and Suite Pro at $115/agent/mo. Help Scout offers Standard at $25/user/mo annual ($30 monthly) and Plus at $45/user/mo annual ($54 monthly). By contrast, Crisp uses workspace flat pricing: Mini at $45/mo and Essentials at $95/mo for tenant live chat—meaning three or more part-time managers can share one Crisp Mini inbox for $45/mo instead of multiplying per-agent fees."
+      ],
+      "table": {
+        "headers": [
+          "Category",
+          "Vendor",
+          "Verified 2026 USD Tiers",
+          "Seat vs Flat-Tier Economics"
+        ],
+        "rows": [
+          [
+            "E-signatures",
+            "Docusign",
+            "Personal $11/mo ($132/yr); Standard $30/user/mo annual; Business Pro $45/user/mo annual",
+            "Single-owner operators can use Personal; multi-manager teams pay per user for shared templates."
+          ],
+          [
+            "E-signatures",
+            "PandaDoc",
+            "Free 5 docs/mo; Starter $19/seat/mo annual ($35 mo); Business $49 ($65 mo)",
+            "Useful free ceiling for rare commercial addenda; annual billing cuts Starter monthly cost nearly in half."
+          ],
+          [
+            "Support desk",
+            "Zendesk",
+            "Support Team $19/agent/mo annual; Suite Team $55/agent/mo; Suite Pro $115/agent/mo",
+            "Scales cleanly with larger regional support pods; Suite plans jump steeply from Support Team."
+          ],
+          [
+            "Support desk",
+            "Help Scout",
+            "Standard $25/user/mo annual ($30 monthly); Plus $45/user/mo annual ($54 monthly)",
+            "Shared email inbox style suits polite tenant communication and unit-transfer threads."
+          ],
+          [
+            "Live chat & support",
+            "Crisp",
+            "Workspace flat pricing: Mini $45/mo; Essentials $95/mo",
+            "Flat workspace fee beats 2+ Help Scout Standard seats ($50/mo annual) for basic chat and inbox sharing."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Shift Scheduling, Asset Inventory & Maintenance Dispatch",
+      "paragraphs": [
+        "Even largely automated facilities need on-site staff or roving managers for lock cuts, overlock checks, unit clean-outs, HVAC inspections, and vendor escorts. Three shift-scheduling tools carry public 2026 USD rates: When I Work starts at Essentials $2.50/user/mo, Pro $5/user/mo, and Premium $8/user/mo. Deputy charges Core $5/user/mo, Ops $6.50/user/mo, and Pro $9/user/mo (USD excluding tax). Homebase switches from per-user pricing to per-location pricing: Free for 1 location with up to 10 staff, Essentials at $30/loc/mo, and All-in-One at $120/loc/mo.",
+        "That model difference creates a simple crossover rule. A single 100-unit facility with three part-time attendants pays $0 on Homebase Free. Once you expand to three locations with five total staff, Homebase Essentials costs $90/mo across three locations, whereas When I Work Essentials would be $12.50/mo for five users (or Deputy Core at $25/mo excluding tax) if you only need scheduling without Homebase's broader location bundle.",
+        "For physical spare parts—padlocks, cylinder sets, door springs, keypad batteries, cleaning supplies, and tools—Sortly offers a free tier up to 100 items, Advanced at $24/mo annual ($49 monthly), and Ultra at $74/mo annual ($149 monthly). When facilities dispatch maintenance technicians or recurring service contractors, Housecall Pro lists Basic at $59/mo billed annually ($79 monthly)."
+      ],
+      "table": {
+        "headers": [
+          "Category",
+          "Vendor",
+          "Verified 2026 USD Tiers",
+          "Multi-Site & Headcount Fit"
+        ],
+        "rows": [
+          [
+            "Shift scheduling",
+            "When I Work",
+            "Essentials $2.50/user/mo; Pro $5/user/mo; Premium $8/user/mo",
+            "Lowest paid per-user rate for lean roving crews covering multiple unmanned sites."
+          ],
+          [
+            "Shift scheduling",
+            "Deputy",
+            "Core $5/user/mo; Ops $6.50/user/mo; Pro $9/user/mo (USD excl. tax)",
+            "Purpose-built shift roster controls; budget applicable taxes separately from listed rates."
+          ],
+          [
+            "Shift scheduling",
+            "Homebase",
+            "Free 1 loc (<=10 staff); Essentials $30/loc/mo; All-in-One $120/loc/mo",
+            "Unbeatable at 1 location with <=10 staff; evaluate per-location cost carefully past site two."
+          ],
+          [
+            "Asset inventory",
+            "Sortly",
+            "Free 100 items; Advanced $24/mo annual ($49 mo); Ultra $74/mo annual ($149 mo)",
+            "Tracks locks, spare parts, and site equipment; annual billing avoids a steep monthly surcharge."
+          ],
+          [
+            "Maintenance dispatch",
+            "Housecall Pro",
+            "Basic $59/mo billed annually ($79 monthly)",
+            "Helps coordinate door repairs, electrical contractors, and recurring preventive maintenance."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "7. Internal Operations, Tour Scheduling & Async Video",
+      "paragraphs": [
+        "Day-to-day coordination across owners, relief managers, and virtual assistants depends on a quiet layer of general-purpose SaaS apps. Many small single-site operators stay on generous free plans during year one, then hit seat, history, or automation limits as soon as a second location opens.",
+        "For internal messaging, SOP wikis, unit-maintenance trackers, issue tracking, and workflow glue: Slack offers Free (90-day history), Pro at $7.25/user/mo annual ($8.75 monthly), and Business+ at $15/user/mo annual ($18 monthly). Notion offers Free personal, Plus at $10/seat/mo, and Business at $20/seat/mo for facility SOP wikis. Airtable lists Team at $20/user/mo annual and Business at $45/user/mo annual for structured unit maintenance trackers. Linear offers Free (2 teams, 250 issues) and Basic at $10/user/mo billed annually. Zapier provides Free (100 tasks/mo), Professional from $19.99/mo billed annually, and Team from $69/mo to connect web leads, SMS alerts, and spreadsheet logs.",
+        "For facility tour booking and site-visit appointments, five tools publish clear USD pricing: Setmore (Free up to 4 users; Pro $5/user/mo billed annually or $12 monthly), Calendly (Free tier; Standard $10/seat/mo; Teams $16/seat/mo), SavvyCal (Basic $10/user/mo billed annually or $12 monthly), Cal.com (Free for individuals; Teams $12/user/mo; Organizations $28/user/mo), and Acuity Scheduling (Starter $16/$20 mo, Standard $27/$34 mo, Premium $55/$69 mo annual/monthly). Loom rounds out remote staff training and walkthrough clips with Starter $0 (25 videos), Business at $18/user/mo, and Business+AI at $24/user/mo."
+      ],
+      "table": {
+        "headers": [
+          "Tool",
+          "Primary Facility Role",
+          "Verified 2026 USD Tiers",
+          "Free Tier & Annual Discount Notes"
+        ],
+        "rows": [
+          [
+            "Slack",
+            "Team messaging & gate alerts",
+            "Pro $7.25/user/mo annual ($8.75 mo); Business+ $15 ($18 mo)",
+            "Free tier retains 90-day history; Pro preserves older lock-change logs."
+          ],
+          [
+            "Notion",
+            "Facility SOP wiki & checklists",
+            "Plus $10/seat/mo; Business $20/seat/mo",
+            "Free personal plan; upgrade when multiple managers co-edit SOPs."
+          ],
+          [
+            "Airtable",
+            "Unit maintenance & turn trackers",
+            "Team $20/user/mo annual; Business $45/user/mo annual",
+            "Useful when core software lacks flexible repair-board views."
+          ],
+          [
+            "Linear",
+            "Renovation & IT issue tracking",
+            "Basic $10/user/mo billed annually",
+            "Free covers 2 teams and 250 issues for lean operator teams."
+          ],
+          [
+            "Zapier",
+            "Cross-app workflow automation",
+            "Professional from $19.99/mo annual; Team from $69/mo",
+            "Free covers 100 tasks/mo; watch task spikes from SMS webhooks."
+          ],
+          [
+            "Cal.com",
+            "Tour & move-in booking",
+            "Teams $12/user/mo; Organizations $28/user/mo",
+            "Free for individuals; Teams fits multi-site manager handoffs."
+          ],
+          [
+            "Calendly",
+            "Prospective tenant tour links",
+            "Standard $10/seat/mo; Teams $16/seat/mo",
+            "Free tier supports basic single-calendar tour links."
+          ],
+          [
+            "Acuity Scheduling",
+            "Site visits & appointment tiers",
+            "Starter $16/$20; Standard $27/$34; Premium $55/$69 mo",
+            "Flat tiers shown as annual/monthly; no per-seat multiplication."
+          ],
+          [
+            "Setmore",
+            "Front-desk booking calendar",
+            "Pro $5/user/mo annual ($12 monthly)",
+            "Free covers up to 4 users—strong option for lean multi-shift sites."
+          ],
+          [
+            "SavvyCal",
+            "Commercial tenant site visits",
+            "Basic $10/user/mo annual ($12 monthly)",
+            "Saves $2/user/mo on annual billing versus monthly."
+          ],
+          [
+            "Loom",
+            "Async walkthroughs & training",
+            "Business $18/user/mo; Business+AI $24/user/mo",
+            "Starter is $0 up to 25 videos for recording gate-reset instructions."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "8. Worked Monthly Budgets: 100-Unit, 250-Unit & 3-Site Operators",
+      "paragraphs": [
+        "To show how companion tools accumulate in practice, the table below builds three realistic fixed recurring USD software stacks using strictly verified 2026 rate cards and annual-billed unit rates where noted. Every line item is auditable against the official vendor pricing pages cited at the bottom of this guide.",
+        "In the 100-unit lean single-site scenario (1 staff seat, relying on free tiers for shift scheduling, tour links, chat, SOPs, and lock inventory), core Unit Trac fees equal $70.00/mo while companion tools add $160.08/mo (69.6% of the $230.08/mo fixed recurring total, or $2,760.96/yr). Swapping Unit Trac core plus its $50/mo website add-on ($120.00/mo combined) for CCStorage ($0/mo core plus $99/mo Website + Local Boost) lowers the recurring subtotal by $21.00/mo to $209.08/mo if you keep the remaining companion lines, but adds a $299 one-time setup fee and tenant-paid processing terms.",
+        "In the 250-unit growth single-site scenario (2 staff seats), QuikStor totals $250.00/mo (still under its $295/facility/mo cap) while companion tools add $436.69/mo (63.6% of $686.69/mo, or $8,240.28/yr). In the 3-site regional scenario (3 facilities, 5 staff seats, 3 support agents, 1 dispatch license), Storeganise's starting rate allocates $270.00/mo (3 x $90/mo starting rate before unit-slider adjustments) while companion tools surge to $1,380.25/mo—83.6% of the $1,650.25/mo fixed recurring total ($19,803.00/yr)."
+      ],
+      "table": {
+        "headers": [
+          "Budget Line",
+          "100-Unit Lean (1 Site, 1 Seat)",
+          "250-Unit Growth (1 Site, 2 Seats)",
+          "3-Site Regional (3 Sites, 5 Seats)",
+          "Fee Basis & Exclusions"
+        ],
+        "rows": [
+          [
+            "Core management software",
+            "Unit Trac: $70.00",
+            "QuikStor: $250.00",
+            "Storeganise (start): $270.00",
+            "100x$0.70; 250x$1.00 (<$295 cap); 3x$90 start rate (scales by units)"
+          ],
+          [
+            "Rental / marketing website",
+            "Unit Trac Web/SEO: $50.00",
+            "Storagely: $99.00",
+            "Storagely (x3 sites): $297.00",
+            "3-site figure multiplies starting rate; confirm multi-site quotes"
+          ],
+          [
+            "Payment gateway (fixed)",
+            "Authorize.net: $25.00",
+            "Authorize.net: $25.00",
+            "Authorize.net (x3 accts): $75.00",
+            "Excludes variable 2.9%+$0.30/card or $0.10+$0.10 daily batch"
+          ],
+          [
+            "SMS reminders",
+            "SlickText 500: $29.00",
+            "SimpleTexting annual: $33.20",
+            "SlickText 3,500: $129.00",
+            "SimpleTexting billed $398.40/yr (6,000 credits; extra 5.5c each)"
+          ],
+          [
+            "Email marketing",
+            "Brevo Starter annual: $8.08",
+            "Brevo Standard mo: $18.00",
+            "Mailchimp Standard: $20.00",
+            "Brevo Starter billed $97/yr ($8.08/mo effective)"
+          ],
+          [
+            "Phone lines",
+            "Nextiva Go (1): $10.00",
+            "Quo Starter annual (2): $30.00",
+            "Nextiva Business (5): $125.00",
+            "Per-user seats; excludes local telecom taxes/surcharges"
+          ],
+          [
+            "E-signatures",
+            "Docusign Personal: $11.00",
+            "PandaDoc Starter ann (1): $19.00",
+            "Docusign Standard ann (3): $90.00",
+            "Docusign Personal billed $132/yr; PandaDoc annual vs $35 mo"
+          ],
+          [
+            "Accounting ledger",
+            "Xero Early: $27.00",
+            "Xero Growing: $59.00",
+            "Xero Established: $97.00",
+            "Standard US list rates after introductory promotions"
+          ],
+          [
+            "Tenant chat / support",
+            "$0.00 (core email only)",
+            "Crisp Mini flat: $45.00",
+            "Help Scout Std ann (3): $75.00",
+            "Crisp Mini covers full workspace flat; Help Scout billed per user"
+          ],
+          [
+            "Shift scheduling",
+            "Homebase Free: $0.00",
+            "Deputy Core (2): $10.00",
+            "Homebase Essentials (3): $90.00",
+            "Homebase Free <=10 staff/1 loc; Deputy USD rates excl. tax"
+          ],
+          [
+            "Asset & repair dispatch",
+            "Sortly Free (<=100): $0.00",
+            "Sortly Adv ann: $24.00",
+            "Sortly Ultra ann + Housecall: $133.00",
+            "3-site combines Sortly Ultra $74.00 + Housecall Pro Basic $59.00"
+          ],
+          [
+            "Ops, automation & wikis",
+            "Slack/Notion Free: $0.00",
+            "Slack/Notion/Zapier: $54.49",
+            "Slack/Notion/Air/Zapier: $195.25",
+            "250u: 2x$7.25+2x$10+$19.99; 3-site: 5x$7.25+5x$10+2x$20+$69"
+          ],
+          [
+            "Tour booking & video",
+            "Setmore Free: $0.00",
+            "Calendly Std (2): $20.00",
+            "Cal.com Teams (3)+Loom (1): $54.00",
+            "3-site combines 3x$12.00 Cal.com + 1x$18.00 Loom Business"
+          ],
+          [
+            "FIXED MONTHLY SUBTOTAL",
+            "$230.08/mo",
+            "$686.69/mo",
+            "$1,650.25/mo",
+            "Annualized: $2,760.96 | $8,240.28 | $19,803.00"
+          ],
+          [
+            "Companion share of total",
+            "$160.08 (69.6%)",
+            "$436.69 (63.6%)",
+            "$1,380.25 (83.6%)",
+            "Companion tools exceed core PMS in all three modeled stacks"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "9. Cost-Control Checklist Before Signing Annual Companion Contracts",
+      "paragraphs": [
+        "Most overspending on self-storage software stems from stacked overlaps rather than headline list prices. Operators regularly buy a dedicated website add-on inside their management suite while continuing to pay for Webflow or Framer, or add per-seat support desks even though front-desk teams share one phone queue and email box.",
+        "Before locking annual discounts—which often cut unit costs meaningfully on tools like PandaDoc ($19 vs $35 monthly), Quo ($15 vs $19 monthly), Setmore ($5 vs $12 monthly), Sortly ($24 vs $49 monthly), and Housecall Pro ($59 vs $79 monthly)—audit your entire vendor list against the five checks below."
+      ],
+      "bullets": [
+        "Eliminate duplicate website and SEO line items: Pick either a bundled storage site (CCStorage $99/mo, Storagely $99/mo, Unit Trac $50/mo, QuikStor WordPress $25/facility/mo) or a DIY builder (Framer $10/$30, Webflow $15/$25)—never pay both for the same domain.",
+        "Track free-tier cliffs before hiring staff: Homebase Free covers 1 location up to 10 staff, Mailchimp Free stops at 250 contacts, PandaDoc Free caps at 5 docs/mo, Sortly Free stops at 100 items, Zapier Free caps at 100 tasks/mo, and Slack Free keeps 90 days of history. Calendar reminders prevent mid-month surprise upgrades.",
+        "Run the flat-tier vs per-seat crossover test: Crisp Mini ($45/mo workspace flat) becomes cheaper than Help Scout Standard annual ($25/user/mo) at two users, and Homebase Essentials ($30/loc/mo) should always be weighed against When I Work ($2.50/user/mo) and Deputy ($5/user/mo excl. tax) once you manage multiple locations.",
+        "Separate fixed subscriptions from variable rent-roll charges: Track Authorize.net's $25/mo gateway fee separately from 2.9% + $0.30 card processing (or $0.10 gateway-only + $0.10 daily batch), plus SimpleTexting's 5.5c extra SMS credits and any CCStorage $299 setup fee.",
+        "Keep legal and compliance duties outside software assumptions: Confirm lien-notice, eviction, and auction rules with qualified local legal counsel; confirm tenant insurance underwriting requirements with licensed brokers; verify fire and hazardous-goods rules with local authorities; and verify PCI-DSS obligations with your payment processor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do companion tools account for 63.6% to 83.6% of the worked monthly budgets?",
+      "a": "Core self-storage software fees modeled in this guide sit at $70.00/mo (Unit Trac for 100 units), $250.00/mo (QuikStor for 250 units), and $270.00/mo (Storeganise starting rate for 3 locations). Once operators add a marketing website, fixed payment gateway fee, SMS reminders, email, phone lines, e-signatures, accounting, support, scheduling, inventory, and internal operations tools, those surrounding subscriptions grow faster per seat and per location than the core system."
+    },
+    {
+      "q": "Does Authorize.net's $25/mo fee cover credit card processing?",
+      "a": "No. Based on verified 2026 pricing, $25/mo is the fixed gateway fee. Card processing adds 2.9% + $0.30 per transaction on the all-in option, or $0.10 gateway-only plus $0.10 daily batch when paired with a separate merchant account. This guide is a pricing reference only and does not provide PCI-DSS sign-off."
+    },
+    {
+      "q": "How do CCStorage's $0/mo core fee and $99/mo website compare to Unit Trac for 100 units?",
+      "a": "At 100 units, Unit Trac costs $70.00/mo core plus $50.00/mo for its Premium Website & SEO add-on ($120.00/mo recurring, no setup fee or contract). CCStorage charges $0/mo core software (with tenant-paid processing) plus $99/mo for Website + Local Boost ($21.00/mo lower recurring if you compare those two lines), plus a $299 one-time setup fee. Always confirm processing terms and local fee-disclosure rules before picking tenant-paid billing."
+    },
+    {
+      "q": "When should a storage operator choose Framer or Webflow over Storagely or CCStorage?",
+      "a": "Framer (Basic $10/mo yearly, Pro $30/mo yearly) and Webflow (Basic $15/mo yearly, CMS $25/mo yearly) lower fixed monthly costs compared with Storagely ($99/mo starting) or CCStorage Website + Local Boost ($99/mo). They fit operators who already have design capacity to maintain landing pages and embed external rental links cleanly on mobile."
+    },
+    {
+      "q": "Which SMS platform has lower upfront cost for small vs higher-volume facilities?",
+      "a": "SlickText offers the lowest monthly entry at $29/mo for 500 SMS (scaling up to $49/mo for 1,000, $79/mo for 2,000, $129/mo for 3,500, and $169/mo for 5,000). SimpleTexting starts from $33.20/mo billed annually ($398.40/yr) for 6,000 credits, with extra credits at 5.5c each, which works well for sites willing to commit annually to cover steady reminder volume."
+    },
+    {
+      "q": "Are major self-storage suites like Storable, SiteLink, or storEDGE included in the dollar budgets?",
+      "a": "No. Storable, SiteLink by Storable, storEDGE, Tenant Inc. Hummingbird, Cubby, Easy Storage Solutions, Storage Commander, Noke Smart Entry, PTI Security Systems, OpenTech Alliance, and 86 other catalog entries are quote-only without public USD rate cards. Request itemized quotes separating core software, website, SMS, gateway, and onboarding fees before comparing them to the public-rate stacks here."
+    },
+    {
+      "q": "Can I safely use the Homebase free plan for shift scheduling?",
+      "a": "Homebase Free covers 1 location with up to 10 staff members at $0/mo, making it practical for lean single-site operators. Once you open a second or third location, compare Homebase Essentials ($30/location/mo) directly against per-user tools such as When I Work Essentials ($2.50/user/mo) and Deputy Core ($5/user/mo excluding tax)."
+    },
+    {
+      "q": "Do these software subscriptions cover lien-law compliance, tenant insurance underwriting, or safety certifications?",
+      "a": "No. Software pricing guides and SaaS subscriptions are informational tools only. They never substitute for qualified legal counsel on lien laws, evictions, or auctions, licensed insurance underwriting advice, local fire or hazardous-goods storage certification, or PCI-DSS compliance sign-off."
+    }
+  ],
+  "sources": [
+    { "label": "Unit Trac Pricing", "url": "https://www.unittrac.com/pricing" },
+    { "label": "Storeganise Pricing", "url": "https://storeganise.com/pricing" },
+    { "label": "CCStorage Pricing", "url": "https://www.ccstorage.com/pricing" },
+    { "label": "QuikStor Self-Storage Management Software Pricing", "url": "https://quikstor.com/self-storage-management-software-pricing" },
+    { "label": "Storagely Pricing", "url": "https://storagely.io/pricing/" },
+    { "label": "Webflow Pricing", "url": "https://webflow.com/pricing" },
+    { "label": "Framer Pricing", "url": "https://www.framer.com/pricing" },
+    { "label": "Authorize.net Pricing", "url": "https://www.authorize.net/sign-up/pricing.html" },
+    { "label": "Xero US Pricing Plans", "url": "https://www.xero.com/us/pricing-plans/" },
+    { "label": "SlickText Pricing", "url": "https://www.slicktext.com/pricing" },
+    { "label": "SimpleTexting Pricing", "url": "https://simpletexting.com/pricing/" },
+    { "label": "Brevo Pricing", "url": "https://www.brevo.com/pricing/" },
+    { "label": "Mailchimp Marketing Pricing", "url": "https://mailchimp.com/pricing/marketing/" },
+    { "label": "Quo (OpenPhone) Pricing", "url": "https://www.quo.com/pricing" },
+    { "label": "Nextiva Pricing", "url": "https://www.nextiva.com/nextiva-pricing" },
+    { "label": "Dialpad Pricing", "url": "https://www.dialpad.com/pricing/" },
+    { "label": "Docusign Products & Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "PandaDoc Pricing", "url": "https://www.pandadoc.com/pricing/" },
+    { "label": "Help Scout Pricing", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Zendesk Pricing", "url": "https://www.zendesk.com/pricing/" },
+    { "label": "Crisp Pricing", "url": "https://crisp.chat/en/pricing/" },
+    { "label": "Deputy Pricing", "url": "https://www.deputy.com/pricing" },
+    { "label": "Homebase Pricing", "url": "https://www.joinhomebase.com/pricing" },
+    { "label": "When I Work Pricing", "url": "https://wheniwork.com/pricing" },
+    { "label": "Sortly Pricing", "url": "https://www.sortly.com/pricing/" },
+    { "label": "Housecall Pro Pricing", "url": "https://www.housecallpro.com/pricing/" },
+    { "label": "Slack Pricing", "url": "https://slack.com/pricing" },
+    { "label": "Notion Pricing", "url": "https://www.notion.so/pricing" },
+    { "label": "Airtable Pricing", "url": "https://www.airtable.com/pricing" },
+    { "label": "Zapier Pricing", "url": "https://zapier.com/pricing" }
+  ]
+}
