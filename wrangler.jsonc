@@ -14,38 +14,15 @@
     "binding": "ASSETS"
   },
   "env": {
-    "dev": {
-      "name": "unit-thrush-dir-dev",
-      "routes": [
-        {
-          "pattern": "unitthrush-dev.windseed.app/*",
-          "zone_name": "windseed.app"
-        }
-      ],
-      "vars": {
-        "SITE_STAGE": "dev",
-        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
-        "INDEXNOW_KEY": "dae2a11f5068f88b6c5b85f3c67289ff"
-      },
-      "d1_databases": [
-        {
-          "binding": "DB",
-          "database_name": "unit-thrush-dir-db-dev",
-          "database_id": "b302ce96-e337-41f6-8b93-ca9f370bbf70"
-        }
-      ],
-      "services": [
-        {
-          "binding": "WINDSEED_AUTH",
-          "service": "windseed-app-dev"
-        }
-      ]
-    },
     "prod": {
       "name": "unit-thrush-dir",
       "routes": [
         {
           "pattern": "unitthrush.windseed.app/*",
+          "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "unitthrush-dev.windseed.app/*",
           "zone_name": "windseed.app"
         }
       ],
